@@ -1,11 +1,12 @@
 {
  "tipo": "pacote-regras-icms",
  "versao_formato": 1,
- "versao": "2026.11.19-1055",
- "gerado": "2026-11-19T13:55:30.217Z",
+ "versao": "2026.12.01-1751",
+ "gerado": "2026-12-01T20:51:50.244Z",
  "gerado_por": "Base de Regras de ICMS",
- "ultima_verificacao": "2026-11-16",
+ "ultima_verificacao": "2026-11-23",
  "ufs": [
+  "RS",
   "SC",
   "SP"
  ],
@@ -26,7 +27,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "historico": [
     {
@@ -59,7 +60,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "historico": [
     {
@@ -91,7 +92,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "historico": [
     {
@@ -124,7 +125,7 @@
     "fim": null
    },
    "pagina_atualizada": "07/11/2025",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "historico": [
     {
@@ -168,7 +169,7 @@
     "fim": "2026-12"
    },
    "pagina_atualizada": "29/12/2025",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "historico": [
     {
@@ -204,7 +205,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "historico": [
     {
@@ -244,7 +245,7 @@
     "fim": null
    },
    "pagina_atualizada": "30/05/2023",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "historico": [
     {
@@ -276,7 +277,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "trecho_oficial": "Art. 36. O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado, sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I - for objeto de saída ou prestação de serviço isenta ou não tributada, sendo esta circunstância imprevisível na data da entrada [...]",
    "historico": [
@@ -310,7 +311,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "trecho_oficial": "Art. 30. O crédito será apropriado proporcionalmente nos casos em que a operação ou prestação subseqüente for beneficiada por redução da base de cálculo, na forma prevista na legislação tributária.",
    "historico": [
@@ -343,7 +344,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "trecho_oficial": "Art. 36 [...] IV - vier a perecer, deteriorar-se ou extraviar-se. | SC010001 Estorno de crédito relativo à saída de mercadorias isentas ou não-tributadas, extraviadas, furtadas, etc.",
    "historico": [
@@ -378,7 +379,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "trecho_oficial": "§ 2° Deverão ainda ser estornados, proporcionalmente ao respectivo faturamento [...] os créditos incorridos: [...] II - na prestação de serviço de transporte iniciado em outro Estado.",
    "historico": [
@@ -418,7 +419,7 @@
     "fim": null
    },
    "pagina_atualizada": "27/10/2026 (Anexo 2); Tabela 5.3 A: 01/06/2026",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "trecho_oficial": "Art. 25. Os estabelecimentos prestadores de serviço de transporte, em substituição aos créditos efetivos do imposto, observado o disposto no art. 23, poderão optar por um crédito presumido de 20% (vinte por cento) do valor do ICMS devido na prestação (Convênio 106/96).",
    "historico": [
@@ -459,7 +460,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "trecho_oficial": "Art. 40. Consideram-se acumulados os saldos credores decorrentes de manutenção expressamente autorizada de créditos fiscais relativos a operações ou prestações subseqüentes isentas ou não tributadas.",
    "historico": [
@@ -501,7 +502,7 @@
     "fim": null
    },
    "pagina_atualizada": "14/10/2026",
-   "verificado": "2026-11-16",
+   "verificado": "2026-11-23",
    "status": "aprovada",
    "trecho_oficial": "Art. 2º As tabelas de que trata o caput do art. 1º deste Ato serão disponibilizadas na página oficial da Secretaria de Estado da Fazenda, no endereço eletrônico https://www.sef.sc.gov.br/saiba-mais/sped-fiscal.",
    "historico": [
@@ -517,6 +518,271 @@
     }
    ],
    "aprovado_em": "2026-11-18"
+  },
+  {
+   "id": "RS-ESTORNO-ISENTAS",
+   "uf": "RS",
+   "tema": "estorno_isentas",
+   "titulo": "Estorno do crédito quando a saída ou prestação seguinte é isenta ou não tributada",
+   "resumo": "O crédito é estornado quando a mercadoria ou o serviço tomado for usado em saída ou prestação isenta ou não tributada, salvo as manutenções do art. 35 (exportação etc.). No RS o estorno NÃO vai no E111: emite-se NF-e de ajuste (CFOP 5.949) e lança-se em C197/D197 (Tabela 5.3) com RS40000213 (mercadoria) ou RS40001213 (transporte); na GIA, Anexo XV, código 02.",
+   "efeito": {
+    "codigo_e111": null,
+    "codigo_c197_d197": "RS40000213",
+    "codigo_c197_d197_transporte": "RS40001213",
+    "codigo_e111_sem_nf": "RS000013"
+   },
+   "fundamento": "RICMS/RS, Livro I, art. 34, I e III, e art. 35; Livro II, art. 25, VI (NF de estorno); IN DRP 45/98, Tít. I, Cap. LI, 4.4.2, 'f'; Tabela 5.3 do RS (v. 100): RS40000213 e RS40001213",
+   "url": "http://www.legislacao.sefaz.rs.gov.br/Site/Document.aspx?inpKey=109362",
+   "vigencia": {
+    "ini": "2012-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.048 (DOE 10/11/2026)",
+   "verificado": "2026-11-11",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 34 - O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I - for objeto de saída ou prestação de serviço não-tributada ou isenta, sendo esta circunstância imprevisível na data da entrada [...]",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (RS)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-01",
+     "mudanca": "Aprovada",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-01"
+  },
+  {
+   "id": "RS-ESTORNO-REDUCAO",
+   "uf": "RS",
+   "tema": "estorno_reducao_base",
+   "titulo": "Estorno proporcional na saída com redução de base de cálculo",
+   "resumo": "Desde 01/2021 (Conv. ICMS 117/20), o art. 34, I, vale proporcionalmente para saídas com base reduzida: estorna-se a diferença entre o crédito tomado e o admitido pelo art. 33, IV, nota 04, salvo as reduções do art. 35. Lançamento igual ao da isenção: C197/D197 com RS40000213 ou RS40001213, com NF de estorno.",
+   "efeito": {
+    "codigo_e111": null,
+    "codigo_c197_d197": "RS40000213",
+    "codigo_c197_d197_transporte": "RS40001213",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/RS, Livro I, art. 34, I, nota, e § 7º; art. 33, IV, notas 03 e 04; art. 35; IN DRP 45/98, Cap. LI, 4.4.2, 'f'; Tabela 5.3 do RS: RS40000213 e RS40001213",
+   "url": "http://www.legislacao.sefaz.rs.gov.br/Site/Document.aspx?inpKey=109362",
+   "vigencia": {
+    "ini": "2021-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.048 (DOE 10/11/2026)",
+   "verificado": "2026-11-11",
+   "status": "aprovada",
+   "trecho_oficial": "O disposto neste inciso aplica-se, na proporção que representar, nas hipóteses de saídas de mercadorias ou prestações de serviços com redução de base de cálculo do imposto, hipótese em que o montante a estornar será a diferença entre o imposto creditado e o crédito fiscal admitido nos termos do art. 33, IV, nota 04.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (RS)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-01",
+     "mudanca": "Aprovada",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-01"
+  },
+  {
+   "id": "RS-ESTORNO-PERDA",
+   "uf": "RS",
+   "tema": "estorno_perda",
+   "titulo": "Estorno por perecimento, deterioração, extravio, furto ou roubo",
+   "resumo": "O crédito é estornado quando a mercadoria perecer, deteriorar-se ou extraviar-se (a orientação oficial inclui furto e roubo). Emite-se NF-e de baixa (CFOP 5.927) e o débito vai em C197 com RS40000213; na GIA, Anexo XV, código 02.",
+   "efeito": {
+    "codigo_e111": null,
+    "codigo_c197_d197": "RS40000213"
+   },
+   "fundamento": "RICMS/RS, Livro I, art. 34, V; Livro II, art. 25, XII, nota 2; IN DRP 45/98, Cap. LI, 4.4.2, 'f'; Tabela 5.3 do RS: RS40000213",
+   "url": "https://atendimento.receita.rs.gov.br/no-caso-de-baixa-de-estoque-de-mercadoria-por-extravio-perecimento-deterioracao-furto-ou-roubo-devo-estornar-o-icms",
+   "vigencia": {
+    "ini": "2012-01",
+    "fim": null
+   },
+   "pagina_atualizada": "FAQ de 09/12/2021; RICMS atualizado até o Decreto 59.048",
+   "verificado": "2026-11-11",
+   "status": "aprovada",
+   "trecho_oficial": "RICMS/RS, Livro I, art. 34: V - vier a perecer, deteriorar-se ou extraviar-se. Tabela 5.3: RS40000213 - \"Outros Débitos\" - Mercadoria - Livro I, art 34 - Estorno de créditos",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (RS)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-01",
+     "mudanca": "Aprovada",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-01"
+  },
+  {
+   "id": "RS-ESTORNO-TRANSPORTE-OUTRA-UF",
+   "uf": "RS",
+   "tema": "estorno_transporte_outra_uf",
+   "titulo": "Transportadora: crédito dos insumos só nas prestações com ICMS devido ao RS",
+   "resumo": "Pela orientação oficial da Receita Estadual (FAQ de 07/07/2025), a transportadora só credita o consumido nas prestações com ICMS devido ao RS, de forma proporcional; o consumo em prestações iniciadas em outra UF não dá crédito no RS. Atenção: base é a FAQ oficial, sem norma ou parecer publicado com o texto completo. Estorno em D197/C197 com RS40001213 (ou E111 RS000013 sem NF).",
+   "efeito": {
+    "codigo_e111": null,
+    "codigo_c197_d197": "RS40001213",
+    "codigo_c197_d197_transporte": "RS40001213",
+    "codigo_e111_sem_nf": "RS000013",
+    "proporcional": true
+   },
+   "fundamento": "FAQ oficial da Receita Estadual/RS (com base no RICMS/RS, Livro I, arts. 32, XXI, e 33, III); IN DRP 45/98, Cap. LI, 4.4.1, 'h', e 4.4.2, 'f'",
+   "url": "https://atendimento.receita.rs.gov.br/3-a-que-creditos-de-icms-o-prestador-do-servico-de-transporte-tem-direito",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "07/07/2025",
+   "verificado": "2026-11-23",
+   "status": "aprovada",
+   "trecho_oficial": "só é possível o crédito relativo ao que foi consumido nas prestações com ICMS para ao RS [...] Deve ser observada a apropriação proporcional do crédito",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (RS)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-01",
+     "mudanca": "Aprovada",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-01"
+  },
+  {
+   "id": "RS-TRANSP-OUTORGADO",
+   "uf": "RS",
+   "tema": "credito_outorgado_transporte",
+   "titulo": "Crédito presumido de 20% no transporte (opcional, veda os demais créditos)",
+   "resumo": "O prestador de transporte (exceto aéreo) pode optar por crédito presumido de 20% do ICMS das prestações; a opção veda quaisquer outros créditos, vale para todos os estabelecimentos, é registrada no RUDFTO e só pode ser desfeita no início de um novo ano. Não vale para prestações isentas (art. 10, IX) nem com ST (Livro III, art. 54). Sem data final. Na EFD: E111 RS020301 e D197 informativo RS99980001.",
+   "efeito": {
+    "percentual": 0.2,
+    "veda_outros_creditos": true,
+    "opcional": true,
+    "codigo_e111": "RS020301",
+    "codigo_e111_extemporaneo": "RS020302",
+    "codigo_c197_d197_informativo": "RS99980001"
+   },
+   "fundamento": "RICMS/RS, Livro I, art. 32, XXI, notas 01 a 06; IN DRP 45/98, Cap. LI, 4.4.1 e 4.4.2; Tabela 5.1.1 do RS: RS020301; Tabela 5.3: RS99980001",
+   "url": "http://www.legislacao.sefaz.rs.gov.br/Site/Document.aspx?inpKey=109362",
+   "vigencia": {
+    "ini": "2005-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.048 (DOE 10/11/2026)",
+   "verificado": "2026-11-11",
+   "status": "aprovada",
+   "trecho_oficial": "XXI - aos estabelecimentos prestadores de serviço de transporte, exceto o aéreo, em montante igual ao que resultar da aplicação do percentual de 20% [...] NOTA 03 - Este crédito fiscal será apropriado por opção do contribuinte, hipótese em que fica vedada a apropriação de quaisquer outros créditos.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (RS)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-01",
+     "mudanca": "Aprovada",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-01"
+  },
+  {
+   "id": "RS-CRED-ACUMULADO",
+   "uf": "RS",
+   "tema": "credito_acumulado",
+   "titulo": "Transferência de saldo credor acumulado (Livro I, arts. 56 a 59)",
+   "resumo": "O saldo credor de exportação ou equiparada (art. 58) pode ir para outro estabelecimento próprio no RS, sucessor ou fornecedores, com limites em UPF-RS; os demais saldos (art. 59) só nas hipóteses listadas. Para transportadora rodoviária de cargas, o art. 59, II, 'm', permite transferir a fabricante como pagamento de veículos (8701/8704) até 75% do valor. Transferir a terceiros exige regularidade e autorização no sistema de transferência de saldo credor. E111: RS000600 (cedente) e RS020200 (recebido).",
+   "efeito": {
+    "hipoteses": [
+     "exportação e equiparadas (art. 58)",
+     "demais saldos para estabelecimento próprio no RS (art. 59, I)",
+     "transportadora de cargas para fabricante de veículos 8701/8704, até 75% (art. 59, II, 'm')"
+    ],
+    "codigos_e111": {
+     "RS000600": "débito por transferência de saldo credor",
+     "RS020200": "crédito recebido por transferência",
+     "RS011200": "estorno para controle no registro 1200"
+    }
+   },
+   "fundamento": "RICMS/RS, Livro I, arts. 56 a 59; IN DRP 45/98, Tít. I, Cap. VIII; Tabelas 5.1.1 e 5.3 do RS",
+   "url": "http://www.legislacao.sefaz.rs.gov.br/Site/Document.aspx?inpKey=109362",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.048 (DOE 10/11/2026)",
+   "verificado": "2026-11-11",
+   "status": "aprovada",
+   "trecho_oficial": "m) por estabelecimento prestador de serviço de transporte rodoviário de cargas, em favor de estabelecimento industrial fabricante, a título de pagamento na aquisição de veículos classificados nas posições 8701 e 8704 [...] até o limite de 75% (setenta e cinco por cento) do valor do veículo adquirido",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (RS)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-01",
+     "mudanca": "Aprovada",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-01"
+  },
+  {
+   "id": "RS-TABELA-511",
+   "uf": "RS",
+   "tema": "tabela_ajustes",
+   "titulo": "Códigos de estorno de créditos do RS (Tabela 5.1.1 v.65 e Tabela 5.3 v.100)",
+   "resumo": "O RS publica as tabelas da EFD no Portal SPED; o uso está na IN DRP 45/98, Cap. LI. Os códigos RS01 do E111 são para casos específicos; o estorno comum do art. 34 fica na Tabela 5.3 (RS4000x213). O genérico RS019999 acabou em 30/06/2012.",
+   "efeito": {
+    "codigos": {
+     "RS40000213": "C197/D197 - Outros débitos - mercadoria - art. 34 (estorno de créditos)",
+     "RS40001213": "C197/D197 - Outros débitos - transporte - art. 34 (estorno de créditos)",
+     "RS40002213": "C197/D197 - Outros débitos - comunicação - art. 34",
+     "RS40003213": "C197/D197 - Outros débitos - energia elétrica - art. 34",
+     "RS000013": "E111 - Outros débitos sem emissão de NF",
+     "RS011502": "E111 - crédito de operações anteriores a saídas monofásicas de combustíveis",
+     "RS011524": "E111 - crédito indevido, antes de Auto de Lançamento",
+     "RS011525": "E111 - crédito indevido, depois de Auto de Lançamento"
+    }
+   },
+   "fundamento": "Tabela 5.1.1 do RS (v. 65) e Tabela 5.3 do RS (v. 100), Portal SPED; IN DRP 45/98, Cap. LI, 4.4.1 e 4.4.2",
+   "url": "http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.aspx?CodSistema=SpedFiscal",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "5.1.1 v.65; 5.3 v.100 (baixadas em 11/11/2026)",
+   "verificado": "2026-11-23",
+   "status": "aprovada",
+   "trecho_oficial": "RS40001213|\"Outros Débitos\" - Transporte - Livro I, art 34 - Estorno de créditos|01012012|",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (RS)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-01",
+     "mudanca": "Aprovada",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-01"
   }
  ]
 }
