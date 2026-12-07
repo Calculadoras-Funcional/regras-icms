@@ -1,11 +1,12 @@
 {
  "tipo": "pacote-regras-icms",
  "versao_formato": 1,
- "versao": "2026.12.01-1751",
- "gerado": "2026-12-01T20:51:50.244Z",
+ "versao": "2026.12.07-1336",
+ "gerado": "2026-12-07T16:36:25.790Z",
  "gerado_por": "Base de Regras de ICMS",
- "ultima_verificacao": "2026-11-23",
+ "ultima_verificacao": "2026-12-07",
  "ufs": [
+  "ES",
   "RS",
   "SC",
   "SP"
@@ -27,7 +28,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "historico": [
     {
@@ -60,7 +61,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "historico": [
     {
@@ -92,7 +93,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "historico": [
     {
@@ -125,7 +126,7 @@
     "fim": null
    },
    "pagina_atualizada": "07/11/2025",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "historico": [
     {
@@ -169,7 +170,7 @@
     "fim": "2026-12"
    },
    "pagina_atualizada": "29/12/2025",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "historico": [
     {
@@ -205,7 +206,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "historico": [
     {
@@ -245,7 +246,7 @@
     "fim": null
    },
    "pagina_atualizada": "30/05/2023",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "historico": [
     {
@@ -277,7 +278,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "Art. 36. O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado, sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I - for objeto de saída ou prestação de serviço isenta ou não tributada, sendo esta circunstância imprevisível na data da entrada [...]",
    "historico": [
@@ -311,7 +312,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "Art. 30. O crédito será apropriado proporcionalmente nos casos em que a operação ou prestação subseqüente for beneficiada por redução da base de cálculo, na forma prevista na legislação tributária.",
    "historico": [
@@ -344,7 +345,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "Art. 36 [...] IV - vier a perecer, deteriorar-se ou extraviar-se. | SC010001 Estorno de crédito relativo à saída de mercadorias isentas ou não-tributadas, extraviadas, furtadas, etc.",
    "historico": [
@@ -379,7 +380,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "§ 2° Deverão ainda ser estornados, proporcionalmente ao respectivo faturamento [...] os créditos incorridos: [...] II - na prestação de serviço de transporte iniciado em outro Estado.",
    "historico": [
@@ -419,7 +420,7 @@
     "fim": null
    },
    "pagina_atualizada": "27/10/2026 (Anexo 2); Tabela 5.3 A: 01/06/2026",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "Art. 25. Os estabelecimentos prestadores de serviço de transporte, em substituição aos créditos efetivos do imposto, observado o disposto no art. 23, poderão optar por um crédito presumido de 20% (vinte por cento) do valor do ICMS devido na prestação (Convênio 106/96).",
    "historico": [
@@ -460,7 +461,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "Art. 40. Consideram-se acumulados os saldos credores decorrentes de manutenção expressamente autorizada de créditos fiscais relativos a operações ou prestações subseqüentes isentas ou não tributadas.",
    "historico": [
@@ -502,7 +503,7 @@
     "fim": null
    },
    "pagina_atualizada": "14/10/2026",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "Art. 2º As tabelas de que trata o caput do art. 1º deste Ato serão disponibilizadas na página oficial da Secretaria de Estado da Fazenda, no endereço eletrônico https://www.sef.sc.gov.br/saiba-mais/sped-fiscal.",
    "historico": [
@@ -537,8 +538,8 @@
     "ini": "2012-01",
     "fim": null
    },
-   "pagina_atualizada": "RICMS atualizado até o Decreto 59.048 (DOE 10/11/2026)",
-   "verificado": "2026-11-11",
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.102 (DOE 01/12/2026)",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "Art. 34 - O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I - for objeto de saída ou prestação de serviço não-tributada ou isenta, sendo esta circunstância imprevisível na data da entrada [...]",
    "historico": [
@@ -573,8 +574,8 @@
     "ini": "2021-01",
     "fim": null
    },
-   "pagina_atualizada": "RICMS atualizado até o Decreto 59.048 (DOE 10/11/2026)",
-   "verificado": "2026-11-11",
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.102 (DOE 01/12/2026)",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "O disposto neste inciso aplica-se, na proporção que representar, nas hipóteses de saídas de mercadorias ou prestações de serviços com redução de base de cálculo do imposto, hipótese em que o montante a estornar será a diferença entre o imposto creditado e o crédito fiscal admitido nos termos do art. 33, IV, nota 04.",
    "historico": [
@@ -607,8 +608,8 @@
     "ini": "2012-01",
     "fim": null
    },
-   "pagina_atualizada": "FAQ de 09/12/2021; RICMS atualizado até o Decreto 59.048",
-   "verificado": "2026-11-11",
+   "pagina_atualizada": "FAQ de 09/12/2021; RICMS atualizado até o Decreto 59.102",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "RICMS/RS, Livro I, art. 34: V - vier a perecer, deteriorar-se ou extraviar-se. Tabela 5.3: RS40000213 - \"Outros Débitos\" - Mercadoria - Livro I, art 34 - Estorno de créditos",
    "historico": [
@@ -645,7 +646,7 @@
     "fim": null
    },
    "pagina_atualizada": "07/07/2025",
-   "verificado": "2026-11-23",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "só é possível o crédito relativo ao que foi consumido nas prestações com ICMS para ao RS [...] Deve ser observada a apropriação proporcional do crédito",
    "historico": [
@@ -682,8 +683,8 @@
     "ini": "2005-01",
     "fim": null
    },
-   "pagina_atualizada": "RICMS atualizado até o Decreto 59.048 (DOE 10/11/2026)",
-   "verificado": "2026-11-11",
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.102 (DOE 01/12/2026)",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "XXI - aos estabelecimentos prestadores de serviço de transporte, exceto o aéreo, em montante igual ao que resultar da aplicação do percentual de 20% [...] NOTA 03 - Este crédito fiscal será apropriado por opção do contribuinte, hipótese em que fica vedada a apropriação de quaisquer outros créditos.",
    "historico": [
@@ -724,8 +725,8 @@
     "ini": null,
     "fim": null
    },
-   "pagina_atualizada": "RICMS atualizado até o Decreto 59.048 (DOE 10/11/2026)",
-   "verificado": "2026-11-11",
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.102 (DOE 01/12/2026)",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "m) por estabelecimento prestador de serviço de transporte rodoviário de cargas, em favor de estabelecimento industrial fabricante, a título de pagamento na aquisição de veículos classificados nas posições 8701 e 8704 [...] até o limite de 75% (setenta e cinco por cento) do valor do veículo adquirido",
    "historico": [
@@ -766,8 +767,8 @@
     "ini": null,
     "fim": null
    },
-   "pagina_atualizada": "5.1.1 v.65; 5.3 v.100 (baixadas em 11/11/2026)",
-   "verificado": "2026-11-23",
+   "pagina_atualizada": "5.1.1 v.65; 5.3 v.100 (baixadas em 07/12/2026)",
+   "verificado": "2026-12-07",
    "status": "aprovada",
    "trecho_oficial": "RS40001213|\"Outros Débitos\" - Transporte - Livro I, art 34 - Estorno de créditos|01012012|",
    "historico": [
@@ -783,6 +784,50 @@
     }
    ],
    "aprovado_em": "2026-12-01"
+  },
+  {
+   "id": "ES-CRED-ACUMULADO",
+   "uf": "ES",
+   "tema": "credito_acumulado",
+   "titulo": "Crédito acumulado (arts. 112 a 136-D): registro 1200, NF de transferência e requerimento",
+   "resumo": "O exportador pode transferir o saldo credor acumulado a outro estabelecimento seu (art. 112, I), transferi-lo a fornecedor situado fora do Estado por protocolo, a título de pagamento de matéria-prima, produto intermediário, material de embalagem ou aquisição de ativo (art. 112, III), ou usá-lo para liquidar, por compensação, o imposto devido na importação de máquinas, aparelhos e equipamentos industriais, mediante Termo de Acordo SEFAZ (art. 112, V). O crédito utilizável vai no registro 1200 (art. 121), a transferência sai por NF própria (art. 122) e o uso depende de requerimento ao Secretário de Estado da Fazenda (art. 132). Reincorporação: E111 ES020203. Obs.: o art. 113 (transferência de até 40% pelo fabricante de máquinas) foi revogado pelo Decreto 3.917-R/2015, efeitos a partir de 05/10/2015.",
+   "efeito": {
+    "hipoteses": [
+     "exportação: transferência a estabelecimento próprio ou a fornecedor fora do Estado por protocolo (art. 112, I e III)",
+     "liquidação por compensação do ICMS de importação de máquinas e equipamentos industriais, mediante Termo de Acordo SEFAZ (art. 112, V)"
+    ],
+    "codigos": {
+     "ES020203": "E111 - reincorporação do crédito acumulado utilizável (registro 1200)"
+    }
+   },
+   "fundamento": "RICMS/ES, arts. 112 (I, III e V), 117, 121, 122 e 132 (art. 113 revogado pelo Dec. 3.917-R/2015, efeitos desde 05/10/2015); Tabela 5.1.1 do ES: ES020203",
+   "url": "https://www3.sefaz.es.gov.br/legislacao/doc/RICMS%20%20%20DEC%201090%20R/02%20-%20T%C3%ADtulo%20I%2F26%20-%20CAP%20IX%20-%20SE%C3%87%20X.htm",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-07",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 112. O estabelecimento exportador que possuir [...] saldo credor acumulado do imposto [...] poderá utilizá-lo para: I - transferi-lo a qualquer outro estabelecimento seu; [...] III - transferi-lo [...] para fornecedor situado fora deste Estado [...]; V - liquidar, mediante compensação, o imposto devido na importação de máquinas, aparelhos e equipamentos industriais",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (ES)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-07",
+     "mudanca": "Removida a hipótese do art. 113 (transferência de até 40% pelo fabricante de máquinas): o art. 113 está revogado desde 05/10/2015 (Dec. 3.917-R/2015). Mantidas as hipóteses vigentes do art. 112 (I, III e V).",
+     "por": "Atualização automática"
+    },
+    {
+     "data": "2026-12-07",
+     "mudanca": "Alteração aprovada: Na primeira leitura do texto integral da Seção X (créditos acumulados) do RICMS/ES baixado localmente pelo coletor, o art. 113 - que a regra citava para a transferência de até 40% pelo fabricante de máquinas - consta como REVOGADO pelo Decreto 3.917-R, de 22/12/2015, com efeitos a partir de 05/10/2015. A regra deve deixar de citar o art. 113 e sua hipótese; permanecem válidas as hipóteses do art. 112 (I - transferência a estabelecimento próprio; III - transferência a fornecedor fora do Estado por protocolo; V - liquidação por compensação do ICMS de importação de máquinas e equipamentos industriais, mediante Termo de Acordo SEFAZ).",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-07"
   }
  ]
 }
