@@ -1,15 +1,21 @@
 {
  "tipo": "pacote-regras-icms",
  "versao_formato": 1,
- "versao": "2026.12.07-1336",
- "gerado": "2026-12-07T16:36:25.790Z",
+ "versao": "2026.12.22-0940",
+ "gerado": "2026-12-22T12:40:00.541Z",
  "gerado_por": "Base de Regras de ICMS",
- "ultima_verificacao": "2026-12-07",
+ "ultima_verificacao": "2026-12-20",
  "ufs": [
   "ES",
+  "GO",
+  "MG",
+  "MS",
+  "MT",
+  "PR",
   "RS",
   "SC",
-  "SP"
+  "SP",
+  "TO"
  ],
  "regras": [
   {
@@ -28,7 +34,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "historico": [
     {
@@ -61,7 +67,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "historico": [
     {
@@ -93,7 +99,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "historico": [
     {
@@ -126,7 +132,7 @@
     "fim": null
    },
    "pagina_atualizada": "07/11/2025",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "historico": [
     {
@@ -170,7 +176,7 @@
     "fim": "2026-12"
    },
    "pagina_atualizada": "29/12/2025",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "historico": [
     {
@@ -206,7 +212,7 @@
     "fim": null
    },
    "pagina_atualizada": "04/06/2025",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "historico": [
     {
@@ -246,7 +252,7 @@
     "fim": null
    },
    "pagina_atualizada": "30/05/2023",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "historico": [
     {
@@ -261,6 +267,261 @@
     }
    ],
    "aprovado_em": "2026-11-09"
+  },
+  {
+   "id": "PR-ESTORNO-ISENTAS",
+   "uf": "PR",
+   "tema": "estorno_isentas",
+   "titulo": "Estorno do crédito quando a saída ou prestação seguinte é isenta ou não tributada",
+   "resumo": "O crédito da entrada ou do serviço tomado é estornado quando a saída ou prestação seguinte for isenta ou não tributada, se isso era imprevisível na entrada (art. 45, I e II); saídas ao exterior ficam fora (art. 46, I). A Tabela 5.1.1 do PR não tem código específico: usa-se PR019999 (demais casos). Para transportadora sem crédito presumido, o estorno sai pelo coeficiente do art. 25, §§ 4º e 5º, com o PR010024.",
+   "efeito": {
+    "codigo_e111": "PR019999",
+    "codigo_e111_transportador_art25": "PR010024"
+   },
+   "fundamento": "RICMS/PR (Decreto 7.871/2017), art. 45, I e II; art. 46, I; Tabela 5.1.1 do PR (NPF 052/2018): PR019999 - demais casos",
+   "url": "http://www.legislacaotributaria.pr.gov.br/sefacre/lpext.dll/RICMS_5141/f/145/96d6?f=templates&fn=document-frame.htm&2.0",
+   "vigencia": {
+    "ini": "2017-10",
+    "fim": null
+   },
+   "pagina_atualizada": "Atualizado até o Decreto 15.266, de 05/10/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 45. O sujeito passivo deverá efetuar o estorno do imposto creditado sempre que o serviço tomado ou a mercadoria ou bem entrados no estabelecimento: I - for objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (PR)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote PR)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "PR-ESTORNO-REDUCAO",
+   "uf": "PR",
+   "tema": "estorno_reducao_base",
+   "titulo": "Estorno proporcional na saída ou prestação com redução de base de cálculo",
+   "resumo": "Com redução de base na operação seguinte, o estorno é proporcional à redução (art. 45, IV), salvo itens do Anexo VI que mantêm o crédito (art. 46, II). Sem código específico: PR019999. Para transportadora sem crédito presumido, a parcela reduzida entra no coeficiente do art. 25, § 5º, com o PR010024.",
+   "efeito": {
+    "codigo_e111": "PR019999",
+    "proporcional": true,
+    "codigo_e111_transportador_art25": "PR010024"
+   },
+   "fundamento": "RICMS/PR, art. 45, IV e § 3º; art. 46, II; art. 25, § 5º; Tabela 5.1.1 do PR: PR019999",
+   "url": "http://www.legislacaotributaria.pr.gov.br/sefacre/lpext.dll/RICMS_5141/f/145/96d6?f=templates&fn=document-frame.htm&2.0",
+   "vigencia": {
+    "ini": "2017-10",
+    "fim": null
+   },
+   "pagina_atualizada": "Atualizado até o Decreto 15.266, de 05/10/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "IV - for objeto de operação ou prestação subsequente com redução de base de cálculo, hipótese em que o estorno será proporcional à redução;",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (PR)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote PR)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "PR-ESTORNO-PERDA",
+   "uf": "PR",
+   "tema": "estorno_perda",
+   "titulo": "Estorno por perecimento, deterioração ou extravio",
+   "resumo": "Mercadoria que perecer, deteriorar-se ou extraviar-se (inclui furto e roubo) exige o estorno do crédito (art. 45, V), salvo estoque perdido em calamidade com decreto e laudo (art. 46, IV). Sem código específico: PR019999.",
+   "efeito": {
+    "codigo_e111": "PR019999"
+   },
+   "fundamento": "RICMS/PR, art. 45, V e § 3º; art. 46, IV e § 3º; Tabela 5.1.1 do PR: PR019999",
+   "url": "http://www.legislacaotributaria.pr.gov.br/sefacre/lpext.dll/RICMS_5141/f/145/96d6?f=templates&fn=document-frame.htm&2.0",
+   "vigencia": {
+    "ini": "2017-10",
+    "fim": null
+   },
+   "pagina_atualizada": "Atualizado até o Decreto 15.266, de 05/10/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "V - vier a perecer, deteriorar-se ou extraviar-se.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (PR)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote PR)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "PR-ESTORNO-TRANSPORTE-OUTRA-UF",
+   "uf": "PR",
+   "tema": "estorno_transporte_outra_uf",
+   "titulo": "Transportadora: estorno dos créditos das prestações em que o PR não é sujeito ativo, isentas ou com base reduzida",
+   "resumo": "A transportadora que não opta pelo crédito presumido pode creditar combustível, lubrificante, pneus, peças e ativo só para prestações em que o PR é sujeito ativo. Ela estorna a parte das prestações iniciadas em outra UF, isentas e com base reduzida, pelo coeficiente (total das prestações - prestações tributadas pelo PR) / total das prestações (§ 5º). Código E111: PR010024, com E113.",
+   "efeito": {
+    "codigo_e111": "PR010024",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/PR, art. 25, § 4º, I a IV, e § 5º; Tabela 5.1.1 do PR: PR010024 (desde 02/10/2017)",
+   "url": "http://www.legislacaotributaria.pr.gov.br/sefacre/lpext.dll/RICMS_5141/f/145/146?f=templates&fn=document-frame.htm&2.0",
+   "vigencia": {
+    "ini": "2017-10",
+    "fim": null
+   },
+   "pagina_atualizada": "Atualizado até o Decreto 15.266, de 05/10/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "IV - realizará o estorno dos créditos correspondentes às prestações de serviço de transporte em que este Estado não seja sujeito ativo e às sujeitas à isenção ou à redução de base de cálculo, apurado na forma estabelecida no § 5º",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (PR)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote PR)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "PR-TRANSP-OUTORGADO",
+   "uf": "PR",
+   "tema": "credito_outorgado_transporte",
+   "titulo": "Crédito presumido de 20% no transporte (opcional, veda os demais créditos)",
+   "resumo": "A transportadora (exceto aérea) pode optar por crédito presumido de 20% do ICMS devido, em substituição ao regime normal; quem opta não aproveita nenhum outro crédito. A opção vale para todos os estabelecimentos, é registrada no RO-e, e a renúncia vale por no mínimo 12 meses. Na EFD, E111 PR021054 (até 12/2022, PR020058). Sem data final.",
+   "efeito": {
+    "percentual": 0.2,
+    "veda_outros_creditos": true,
+    "opcional": true,
+    "codigo_e111": "PR021054",
+    "codigo_e111_ate_2022_12": "PR020058"
+   },
+   "fundamento": "RICMS/PR, Anexo VII, item 46 e notas 1 a 6 (Conv. ICMS 106/1996 e 95/1999); Tabela 5.1.1 do PR: PR021054",
+   "url": "http://www.legislacaotributaria.pr.gov.br/sefacre/lpext.dll/RICMS_5141/13f0/18f3/a2a0?f=templates&fn=document-frame.htm&2.0",
+   "vigencia": {
+    "ini": "2017-10",
+    "fim": null
+   },
+   "pagina_atualizada": "Atualizado até o Decreto 15.266, de 05/10/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "46 Aos prestadores de SERVIÇO DE TRANSPORTE, exceto aéreo, no percentual de 20% (vinte por cento) do valor do ICMS devido na prestação, que será adotado, opcionalmente pelo contribuinte, em substituição ao sistema de tributação normal (Convênio ICMS 106/1996). Notas: 1. o contribuinte que optar pelo benefício não poderá aproveitar quaisquer outros créditos",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (PR)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote PR)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "PR-CRED-ACUMULADO",
+   "uf": "PR",
+   "tema": "credito_acumulado",
+   "titulo": "Crédito acumulado transferível pelo Siscred",
+   "resumo": "É transferível, depois de habilitado, o crédito acumulado de exportação, diferimento, suspensão, redução de base de bem de capital de fabricante paranaense e papel imune (art. 47). Controle no Siscred: credenciamento, habilitação e NF no valor habilitado (art. 50); o habilitado não passa do saldo credor da EFD e o recebedor tem limite mensal (art. 51). E111: PR000072 (transferência realizada) e PR020071 (recebida).",
+   "efeito": {
+    "hipoteses": [
+     "exportação (art. 47, I; proporcional às saídas ao exterior, art. 48)",
+     "diferimento (art. 47, II)",
+     "suspensão (art. 47, III)",
+     "redução de base de bem de capital de fabricante do PR (art. 47, IV)",
+     "papel imune (art. 47, V)"
+    ],
+    "sistema": "Siscred",
+    "codigo_e111_transferencia_realizada": "PR000072",
+    "codigo_e111_transferencia_recebida": "PR020071"
+   },
+   "fundamento": "RICMS/PR, arts. 47 a 53; Tabela 5.1.1 do PR: PR000072 e PR020071",
+   "url": "http://www.legislacaotributaria.pr.gov.br/sefacre/lpext.dll/RICMS_5141/f/96e9/213/214?f=templates&fn=document-frame.htm&2.0",
+   "vigencia": {
+    "ini": "2017-10",
+    "fim": null
+   },
+   "pagina_atualizada": "Atualizado até o Decreto 15.266, de 05/10/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 47. Será passível de transferência, desde que previamente habilitado, o crédito acumulado em conta gráfica oriundo de ICMS cobrado nas operações e prestações anteriores, por esta ou por outra unidade federada, não compensado em decorrência de: I - operação e prestação destinada ao exterior",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (PR)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote PR)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "PR-TABELA-511",
+   "uf": "PR",
+   "tema": "tabela_ajustes",
+   "titulo": "Códigos de estorno de créditos da Tabela 5.1.1 do PR (E111)",
+   "resumo": "Tabela instituída pela NPF 052/2018 e publicada no SPED/PR; alterações por Boletim Informativo da Receita Estadual. Listados os PR01 em vigor mais usados na conferência do saldo credor.",
+   "efeito": {
+    "codigos": {
+     "PR010022": "Ativo imobilizado",
+     "PR010024": "Art. 25, § 4º, IV (transportador) e § 14, II (carga própria)",
+     "PR010042": "Material de uso e consumo",
+     "PR010302": "Estorno decorrente de auto de infração",
+     "PR012000": "Operações sujeitas à tributação monofásica",
+     "PR019999": "Demais casos"
+    }
+   },
+   "fundamento": "NPF 052/2018, arts. 1º e 2º; Tabela 5.1.1 - Estorno de créditos (SPED/PR)",
+   "url": "https://sped.fazenda.pr.gov.br/EFD/Pagina/511-TABELA-DE-CODIGOS-DE-AJUSTES-DA-APURACAO",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "PR019999 | ICMS | Estorno de créditos | Demais casos | 01/01/2009 | Gerar um Registro E111, informando no campo 04 o valor referente a estorno de créditos não previstos nos demais códigos de ajustes da apuração do ICMS.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (PR)",
+     "por": "Claude (conferido no site oficial da Sefaz)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote PR)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
   },
   {
    "id": "SC-ESTORNO-ISENTAS",
@@ -278,7 +539,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "Art. 36. O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado, sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I - for objeto de saída ou prestação de serviço isenta ou não tributada, sendo esta circunstância imprevisível na data da entrada [...]",
    "historico": [
@@ -312,7 +573,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "Art. 30. O crédito será apropriado proporcionalmente nos casos em que a operação ou prestação subseqüente for beneficiada por redução da base de cálculo, na forma prevista na legislação tributária.",
    "historico": [
@@ -345,7 +606,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "Art. 36 [...] IV - vier a perecer, deteriorar-se ou extraviar-se. | SC010001 Estorno de crédito relativo à saída de mercadorias isentas ou não-tributadas, extraviadas, furtadas, etc.",
    "historico": [
@@ -380,7 +641,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "§ 2° Deverão ainda ser estornados, proporcionalmente ao respectivo faturamento [...] os créditos incorridos: [...] II - na prestação de serviço de transporte iniciado em outro Estado.",
    "historico": [
@@ -420,7 +681,7 @@
     "fim": null
    },
    "pagina_atualizada": "27/10/2026 (Anexo 2); Tabela 5.3 A: 01/06/2026",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "Art. 25. Os estabelecimentos prestadores de serviço de transporte, em substituição aos créditos efetivos do imposto, observado o disposto no art. 23, poderão optar por um crédito presumido de 20% (vinte por cento) do valor do ICMS devido na prestação (Convênio 106/96).",
    "historico": [
@@ -461,7 +722,7 @@
     "fim": null
    },
    "pagina_atualizada": "01/09/2026 (RICMS); Tabela A: 14/10/2026",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "Art. 40. Consideram-se acumulados os saldos credores decorrentes de manutenção expressamente autorizada de créditos fiscais relativos a operações ou prestações subseqüentes isentas ou não tributadas.",
    "historico": [
@@ -503,7 +764,7 @@
     "fim": null
    },
    "pagina_atualizada": "14/10/2026",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "Art. 2º As tabelas de que trata o caput do art. 1º deste Ato serão disponibilizadas na página oficial da Secretaria de Estado da Fazenda, no endereço eletrônico https://www.sef.sc.gov.br/saiba-mais/sped-fiscal.",
    "historico": [
@@ -538,8 +799,8 @@
     "ini": "2012-01",
     "fim": null
    },
-   "pagina_atualizada": "RICMS atualizado até o Decreto 59.102 (DOE 01/12/2026)",
-   "verificado": "2026-12-07",
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.118 (DOE 11/12/2026)",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "Art. 34 - O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I - for objeto de saída ou prestação de serviço não-tributada ou isenta, sendo esta circunstância imprevisível na data da entrada [...]",
    "historico": [
@@ -574,8 +835,8 @@
     "ini": "2021-01",
     "fim": null
    },
-   "pagina_atualizada": "RICMS atualizado até o Decreto 59.102 (DOE 01/12/2026)",
-   "verificado": "2026-12-07",
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.118 (DOE 11/12/2026)",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "O disposto neste inciso aplica-se, na proporção que representar, nas hipóteses de saídas de mercadorias ou prestações de serviços com redução de base de cálculo do imposto, hipótese em que o montante a estornar será a diferença entre o imposto creditado e o crédito fiscal admitido nos termos do art. 33, IV, nota 04.",
    "historico": [
@@ -608,8 +869,8 @@
     "ini": "2012-01",
     "fim": null
    },
-   "pagina_atualizada": "FAQ de 09/12/2021; RICMS atualizado até o Decreto 59.102",
-   "verificado": "2026-12-07",
+   "pagina_atualizada": "FAQ de 09/12/2021; RICMS atualizado até o Decreto 59.118",
+   "verificado": "2026-12-14",
    "status": "aprovada",
    "trecho_oficial": "RICMS/RS, Livro I, art. 34: V - vier a perecer, deteriorar-se ou extraviar-se. Tabela 5.3: RS40000213 - \"Outros Débitos\" - Mercadoria - Livro I, art 34 - Estorno de créditos",
    "historico": [
@@ -646,7 +907,7 @@
     "fim": null
    },
    "pagina_atualizada": "07/07/2025",
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "só é possível o crédito relativo ao que foi consumido nas prestações com ICMS para ao RS [...] Deve ser observada a apropriação proporcional do crédito",
    "historico": [
@@ -683,8 +944,8 @@
     "ini": "2005-01",
     "fim": null
    },
-   "pagina_atualizada": "RICMS atualizado até o Decreto 59.102 (DOE 01/12/2026)",
-   "verificado": "2026-12-07",
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.118 (DOE 11/12/2026)",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "XXI - aos estabelecimentos prestadores de serviço de transporte, exceto o aéreo, em montante igual ao que resultar da aplicação do percentual de 20% [...] NOTA 03 - Este crédito fiscal será apropriado por opção do contribuinte, hipótese em que fica vedada a apropriação de quaisquer outros créditos.",
    "historico": [
@@ -725,8 +986,8 @@
     "ini": null,
     "fim": null
    },
-   "pagina_atualizada": "RICMS atualizado até o Decreto 59.102 (DOE 01/12/2026)",
-   "verificado": "2026-12-07",
+   "pagina_atualizada": "RICMS atualizado até o Decreto 59.118 (DOE 11/12/2026)",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "m) por estabelecimento prestador de serviço de transporte rodoviário de cargas, em favor de estabelecimento industrial fabricante, a título de pagamento na aquisição de veículos classificados nas posições 8701 e 8704 [...] até o limite de 75% (setenta e cinco por cento) do valor do veículo adquirido",
    "historico": [
@@ -767,8 +1028,8 @@
     "ini": null,
     "fim": null
    },
-   "pagina_atualizada": "5.1.1 v.65; 5.3 v.100 (baixadas em 07/12/2026)",
-   "verificado": "2026-12-07",
+   "pagina_atualizada": "5.1.1 v.66; 5.3 v.100 (baixadas em 14/12/2026)",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "RS40001213|\"Outros Débitos\" - Transporte - Livro I, art 34 - Estorno de créditos|01012012|",
    "historico": [
@@ -784,6 +1045,955 @@
     }
    ],
    "aprovado_em": "2026-12-01"
+  },
+  {
+   "id": "MT-ESTORNO-ISENTAS",
+   "uf": "MT",
+   "tema": "estorno_isentas",
+   "titulo": "Estorno do crédito por saída ou prestação isenta ou não tributada",
+   "resumo": "Quando a saída isenta ou não tributada não era previsível na entrada, o estorno vai no E111 MT011116 (art. 123, I) ou MT011117 (industrialização). Quando a vedação já é sabida na entrada (art. 116), o estorno é por documento, no C197/D197 MT50000003 (comercialização) ou MT50000002 (industrialização). Exportação é exceção.",
+   "efeito": {
+    "codigo_e111": "MT011116",
+    "codigo_e111_industrializacao": "MT011117",
+    "codigo_c197_d197_vedacao_na_entrada": "MT50000003"
+   },
+   "fundamento": "RICMS/MT (Dec. 2.212/2014), arts. 116, I e II, e 123, I e II; Tabela 5.1.1 de MT (v. 149) e Tabela 5.3 (v. 34)",
+   "url": "http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.aspx?CodSistema=SpedFiscal",
+   "vigencia": {
+    "ini": "2025-11",
+    "fim": null
+   },
+   "pagina_atualizada": "Tabela 5.1.1 v.150; 5.3 v.34 (baixadas em 07/12/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "MT011116|Estorno de crédito do ICMS em virtude de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data de entrada da mercadoria ou da utilização do serviço. Art. 123, I, RICMS/MT.|01112025|",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MT)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MT-ESTORNO-REDUCAO",
+   "uf": "MT",
+   "tema": "estorno_reducao_base",
+   "titulo": "Estorno proporcional por saída com redução de base de cálculo",
+   "resumo": "Estorna-se só a parcela proporcional à redução: E111 MT011120 quando imprevisível (art. 123, V); C197/D197 MT50000005 quando a vedação é sabida na entrada (art. 116, IV). A Informação 101/2024 da Sefaz-MT confirma.",
+   "efeito": {
+    "codigo_e111": "MT011120",
+    "codigo_c197_d197_vedacao_na_entrada": "MT50000005",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/MT, art. 116, IV, e art. 123, V e § 1º; Tabelas 5.1.1 e 5.3 de MT; Informação 101/2024-UDCR/UNERC",
+   "url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/e8724fb274ac641303258b55006ee8f9?OpenDocument",
+   "vigencia": {
+    "ini": "2025-11",
+    "fim": null
+   },
+   "pagina_atualizada": "Informação 101/2024 (29/05/2024)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "quando a saída do produto ou as prestações subsequentes estiverem beneficiadas com redução de base de cálculo, ... proporcionalmente à parcela correspondente à redução",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MT)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MT)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MT-ESTORNO-PERDA",
+   "uf": "MT",
+   "tema": "estorno_perda",
+   "titulo": "Estorno por perecimento, deterioração, extravio, sinistro, furto ou roubo",
+   "resumo": "Estorno integral do crédito no E111 MT011119 (art. 123, IV); a Informação 148/2026 confirma.",
+   "efeito": {
+    "codigo_e111": "MT011119"
+   },
+   "fundamento": "RICMS/MT, art. 123, IV; Tabela 5.1.1 de MT; Informação 148/2026-UDCR/UNERC",
+   "url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/d342190f78370d9903258e600072b266?OpenDocument",
+   "vigencia": {
+    "ini": "2025-11",
+    "fim": null
+   },
+   "pagina_atualizada": "Informação 148/2026 (19/08/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "MT011119|Estorno de crédito do ICMS em virtude de perecimento, deterioração, extravio, sinistro, furto ou roubo. Art. 123, IV, RICMS/MT.|01112025|",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MT)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MT)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MT-ESTORNO-TRANSPORTE-OUTRA-UF",
+   "uf": "MT",
+   "tema": "estorno_transporte_outra_uf",
+   "titulo": "Combustível consumido em prestação iniciada em outra UF não dá crédito em MT",
+   "resumo": "O transportador só credita o combustível consumido em prestação tributada em MT (art. 106, III); o diesel gasto em prestação iniciada em outra UF ou no retorno vazio não dá crédito, mesmo comprado em MT. Pela Informação 181/2026, credita-se o valor da NF no C197 MT00000008 e estorna-se a parte proporcional no E111 MT011121. Pneus, peças e lubrificantes são uso e consumo.",
+   "efeito": {
+    "codigo_e111": "MT011121",
+    "codigo_e111_transportador_art25": "MT011121",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/MT, art. 106, III; Conv. ICMS 26/2023; Informações 181/2026 e 193/2025-UDCR/UNERC",
+   "url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/863437a3b94e6b3003258eab0066ac95?OpenDocument",
+   "vigencia": {
+    "ini": "2026-02",
+    "fim": null
+   },
+   "pagina_atualizada": "Informação 181/2026 (13/10/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "não enseja direito a crédito perante o Estado de Mato Grosso ... devendo, na apuração do imposto, o transportador efetuar o estorno proporcional do crédito",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MT)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MT)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MT-TRANSP-OUTORGADO",
+   "uf": "MT",
+   "tema": "credito_outorgado_transporte",
+   "titulo": "Crédito presumido de 20% na prestação interestadual de transporte (Anexo VI, art. 18)",
+   "resumo": "20% do ICMS devido na prestação interestadual, para transportador inscrito em MT com tomador inscrito; opcional e veda quaisquer outros créditos; opção por termo no RUDFTO, para todos os estabelecimentos, troca só no exercício seguinte. Desde 02/2026 o lançamento é por documento (D197/C197) MT10001003; o E111 MT029011 terminou em 31/05/2026. Sem data final.",
+   "efeito": {
+    "percentual": 0.2,
+    "veda_outros_creditos": true,
+    "opcional": true,
+    "codigo_c197_d197": "MT10001003",
+    "codigo_e111_ate_2026_05": "MT029011"
+   },
+   "fundamento": "RICMS/MT, Anexo VI, art. 18 (Conv. ICMS 106/96); Tabelas 5.3 e 5.1.1 de MT; Informação 026/2025-UDCR/UNERC",
+   "url": "https://app1.sefaz.mt.gov.br/sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/dac0610bdc1ae37b03258c30004aad27?OpenDocument",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "Informação 026/2025 (24/01/2025); Tabela 5.3 v.34",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "fica concedido crédito presumido de 20% (vinte por cento) do valor do ICMS devido na prestação interestadual ... O contribuinte que optar pelo benefício de que trata o caput deste artigo não poderá aproveitar quaisquer outros créditos.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MT)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MT)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MT-CRED-ACUMULADO",
+   "uf": "MT",
+   "tema": "credito_acumulado",
+   "titulo": "Saldo credor acumulado: só o de exportação é transferível",
+   "resumo": "O crédito ligado à exportação é mantido (art. 124) e pode ser transferido, na proporção das exportações sobre o total das saídas, só para estabelecimento da mesma empresa ou interdependente em MT, com registro prévio da NF e registro no sistema da Sefaz (art. 125). Na centralização: MT002231 (débito) e MT022231 (crédito); controle no registro 1200 (MT099999).",
+   "efeito": {
+    "hipoteses": [
+     "exportação (arts. 124 e 125), proporcional às saídas ao exterior",
+     "transferência para estabelecimento da mesma empresa ou interdependente em MT",
+     "centralização do saldo credor (arts. 908 e 909)"
+    ],
+    "codigos": {
+     "MT002231": "E111 - transferência à centralizadora",
+     "MT022231": "E111 - recebimento pela centralizadora"
+    }
+   },
+   "fundamento": "Lei 7.098/98, art. 29; RICMS/MT, arts. 78, 124, 125, 908 e 909; Informação 198/2021",
+   "url": "https://app1.sefaz.mt.gov.br/Sistema/legislacao/respostaconsulta.nsf/5540d90afcacd4f204257057004b655c/935d3d434914ea9604258a08004e265c?OpenDocument",
+   "vigencia": {
+    "ini": "2020-01",
+    "fim": null
+   },
+   "pagina_atualizada": "Informação 198/2021 (19/10/2021)",
+   "verificado": "2026-11-16",
+   "status": "aprovada",
+   "trecho_oficial": "O saldo credor a ser transferido ficará limitado à proporção entre as saídas realizadas ... o saldo credor será transferido para estabelecimento da mesma empresa",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MT)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MT)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MT-TABELA-511",
+   "uf": "MT",
+   "tema": "tabela_ajustes",
+   "titulo": "Códigos de estorno de créditos de MT (Tabela 5.1.1 v.149 e 5.3 v.34)",
+   "resumo": "MT tem códigos E111 específicos desde 11/2025; o genérico MT011111 só na falta de código específico (o MT011114 terminou em 31/12/2025). Na Tabela 5.3 há estornos por documento (MT5000000x) para vedações sabidas na entrada.",
+   "efeito": {
+    "codigos": {
+     "MT011111": "E111 - genérico, só na falta de código específico",
+     "MT011116": "E111 - saída isenta ou NT imprevisível (art. 123, I)",
+     "MT011117": "E111 - industrialização com saída isenta ou NT (art. 123, II)",
+     "MT011119": "E111 - perecimento, extravio, sinistro, furto ou roubo (art. 123, IV)",
+     "MT011120": "E111 - redução de base imprevisível (art. 123, V)",
+     "MT011121": "E111 - parcela não devida do crédito de combustível (Conv. 26/2023)",
+     "MT50000003": "C197/D197 - comercialização com saída isenta ou NT (art. 116, II)",
+     "MT50000005": "C197/D197 - redução de base proporcional (art. 116, IV)",
+     "MT10001003": "C197/D197 - crédito presumido de 20% do transporte"
+    }
+   },
+   "fundamento": "Tabelas 5.1.1 (v. 149) e 5.3 (v. 34) de MT, Portal SPED",
+   "url": "http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.aspx?CodSistema=SpedFiscal",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "5.1.1 v.150; 5.3 v.34 (baixadas em 07/12/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "MT011111|Estorno de créditos para ajuste de apuração ICMS, só deve ser usado na falta de código de ajuste a débito específico|01012011|",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MT)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MT)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MS-ESTORNO-ISENTAS",
+   "uf": "MS",
+   "tema": "estorno_isentas",
+   "titulo": "Estorno por saída ou prestação isenta ou não tributada imprevisível",
+   "resumo": "O crédito é estornado quando a saída isenta ou não tributada não era previsível na entrada (art. 65, I e IV); quando já se sabe na entrada, o crédito é vedado (art. 64). Não há código E111 específico: usa-se o genérico MS019999 (há também o MS50000000 no C197). Exportação não se estorna (§ 4º).",
+   "efeito": {
+    "codigo_e111": "MS019999",
+    "codigo_c197_d197_alternativo": "MS50000000"
+   },
+   "fundamento": "RICMS/MS (Dec. 9.203/1998), arts. 64 e 65, I, IV e § 4º; Tabelas 5.1.1 (v. 48) e 5.3 (v. 20) de MS",
+   "url": "http://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7a2675fdf26e910204256b1f005348a8/d3cc39d3a6aeeda803256cc20066f1fb?OpenDocument",
+   "vigencia": {
+    "ini": "2009-04",
+    "fim": null
+   },
+   "pagina_atualizada": "consultado em 14/12/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 65. O ICMS creditado deve ser estornado sempre que a mercadoria ou o bem entrados no estabelecimento ou o serviço por ele tomado (Art. 72 da Lei n. 1.810/97): I - sejam objeto de saída ou prestação de serviço isentas ou não tributadas, sendo estas circunstâncias imprevisíveis",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MS)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MS)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MS-ESTORNO-REDUCAO",
+   "uf": "MS",
+   "tema": "estorno_reducao_base",
+   "titulo": "Estorno proporcional por saída com redução de base de cálculo",
+   "resumo": "Estorno proporcional à redução quando imprevisível na entrada (art. 65, II); se a base da saída for menor que a da entrada, estorna-se a diferença (art. 65, III). E111 MS010003.",
+   "efeito": {
+    "codigo_e111": "MS010003",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/MS, art. 64, II, 'b', e art. 65, II e III; Tabela 5.1.1 de MS",
+   "url": "http://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7a2675fdf26e910204256b1f005348a8/d3cc39d3a6aeeda803256cc20066f1fb?OpenDocument",
+   "vigencia": {
+    "ini": "2010-09",
+    "fim": null
+   },
+   "pagina_atualizada": "Tabela 5.1.1 de MS v.49",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "II - sejam objeto de saída ou prestação de serviço, com redução da base de cálculo, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço, hipótese em que o estorno deve ser proporcional à redução;",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MS)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MS)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MS-ESTORNO-PERDA",
+   "uf": "MS",
+   "tema": "estorno_perda",
+   "titulo": "Estorno por perecimento, deterioração, extravio, furto, roubo, sinistro ou quebra",
+   "resumo": "Estorno no mesmo valor dos créditos gerados (art. 65, VI e VII, e § 1º). E111 MS010004. A partir de 1º/01/2027, o novo art. 224-H (Cap. II-A, acrescentado pelo Dec. 16.819/2026) determina que, na perda no estoque por extravio, perecimento, deterioração, furto ou roubo, o contribuinte emita NF-e de saída conforme a cláusula terceira do Ajuste SINIEF 49/25 e faça o estorno do ICMS creditado mediante a escrituração dessa NF-e.",
+   "efeito": {
+    "codigo_e111": "MS010004",
+    "procedimento_a_partir_2027": "NF-e de saída (Ajuste SINIEF 49/25, cláusula terceira) com estorno do ICMS creditado via escrituração da própria NF-e (RICMS/MS, art. 224-H, §§ 1º e 2º)"
+   },
+   "fundamento": "RICMS/MS, art. 65, VI e VII, e § 1º, e art. 224-H (Cap. II-A, acrescentado pelo Dec. 16.819/2026; Ajuste SINIEF 49/25); Tabela 5.1.1 de MS",
+   "url": "http://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7a2675fdf26e910204256b1f005348a8/d3cc39d3a6aeeda803256cc20066f1fb?OpenDocument",
+   "vigencia": {
+    "ini": "2010-09",
+    "fim": null
+   },
+   "pagina_atualizada": "RICMS/MS com Cap. II-A (art. 224-H) acrescentado pelo Dec. 16.819/2026 (efeitos a partir de 08/12/2026; procedimento a partir de 01/01/2027); Tabela 5.1.1 v.49",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 224-H. A partir de 1º de janeiro de 2027, na hipótese de perda no estoque de mercadoria por extravio, perecimento, deterioração, furto ou roubo, o contribuinte emitirá NF-e de saída, observado os procedimentos previstos na cláusula terceira do Ajuste SINIEF nº 49/25. [...] § 2º O contribuinte deve efetuar o estorno do ICMS creditado da mercadoria que vier a ser objeto de extravio, perecimento, deterioração, furto ou roubo, mediante a escrituração da NF-e de que trata o caput e § 1º deste artigo.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MS)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-14",
+     "mudanca": "Acrescentado o procedimento do art. 224-H (Cap. II-A, Dec. 16.819/2026): a partir de 01/01/2027, a perda de estoque exige emissão de NF-e de saída (Ajuste SINIEF 49/25) e estorno do ICMS creditado via escrituração dessa NF-e.",
+     "por": "Atualização automática"
+    },
+    {
+     "data": "2026-12-17",
+     "mudanca": "Alteração aprovada: O Dec. 16.819/2026 acrescentou o Cap. II-A e o art. 224-H ao RICMS/MS: a partir de 01/01/2027, a perda no estoque por extravio, perecimento, deterioração, furto ou roubo passa a exigir a emissão de NF-e de saída (Ajuste SINIEF 49/25, cláusula terceira) e o estorno do ICMS creditado mediante a escrituração dessa NF-e. A regra atual (art. 65, VI e VII) só previa o E111 MS010004.",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-17"
+  },
+  {
+   "id": "MS-ESTORNO-TRANSPORTE-OUTRA-UF",
+   "uf": "MS",
+   "tema": "estorno_transporte_outra_uf",
+   "titulo": "Transportador não optante: crédito só do combustível de prestação tributada iniciada em MS",
+   "resumo": "O transportador não optante pelo art. 78 do Anexo I escritura as entradas sem crédito e lança o 'crédito relativo a combustíveis' por demonstrativo por veículo e CT-e (arts. 62-A e 62-B). O percurso de prestação iniciada em outra UF não entra no demonstrativo e não dá crédito; na mesma viagem com prestação iniciada em MS, o crédito é proporcional. Não há código de estorno próprio, porque o crédito indevido não deve ser lançado; a ferramenta usa o genérico MS019999.",
+   "efeito": {
+    "codigo_e111": "MS019999",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/MS, art. 62-A, § 2º, I, e art. 62-B, §§ 1º a 5º e 13 (Decs. 13.741/2013 e 14.003/2014)",
+   "url": "http://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7a2675fdf26e910204256b1f005348a8/d3cc39d3a6aeeda803256cc20066f1fb?OpenDocument",
+   "vigencia": {
+    "ini": "2013-09",
+    "fim": null
+   },
+   "pagina_atualizada": "consultado em 14/12/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "II - tratando-se de prestações iniciadas em outra unidade da Federação, a distância percorrida na sua realização não pode ser considerada no demonstrativo, vedada a utilização de crédito em relação ao combustível consumido no respectivo percurso",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MS)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MS)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MS-TRANSP-OUTORGADO",
+   "uf": "MS",
+   "tema": "credito_outorgado_transporte",
+   "titulo": "Crédito presumido de 20% do transporte (Anexo I, art. 78)",
+   "resumo": "20% do valor devido na prestação, opcional e em substituição ao sistema normal (exceto aéreo e dutoviário de gás com importador em outra UF); veda outros créditos e as entradas são escrituradas sem crédito. Opção no e-RUDFTO; volta ao sistema normal só no ano seguinte. E111 MS021000 (desde 08/2025; o MS020006 terminou em 30/06/2026). Sem data final.",
+   "efeito": {
+    "percentual": 0.2,
+    "veda_outros_creditos": true,
+    "opcional": true,
+    "codigo_e111": "MS021000",
+    "codigo_e111_ate_2026_06": "MS020006"
+   },
+   "fundamento": "RICMS/MS, Anexo I, art. 78 (Conv. ICMS 106/96); Res. SEFAZ/MS 3.497/2026 (alterada pela 3.519/2026); Tabela 5.1.1 de MS",
+   "url": "http://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/34248fea4d6a6d2a04256b210079ce20/41ca53122c77084c042579a0004910b8?OpenDocument",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "Anexo I consultado em 11/11/2026; Res. 3.519/2026 (DOE 05/08/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 78. Aos prestadores de serviço de transporte fica concedido um crédito fiscal de vinte por cento do valor devido na prestação, que será adotado, opcionalmente, pelo contribuinte, em substituição ao sistema normal de tributação (Conv. ICMS 106/96).",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MS)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MS)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MS-CRED-ACUMULADO",
+   "uf": "MS",
+   "tema": "credito_acumulado",
+   "titulo": "Saldo credor acumulado: imputação e transferência com autorização (art. 68)",
+   "resumo": "O saldo de exportação pode ir a estabelecimento próprio e depois a terceiros em MS, na proporção das exportações (art. 68, I); outras origens (alíquota de saída menor, redução ou isenção com manutenção, débito insuficiente) vão a estabelecimento próprio em MS ou a fornecedor de indústria (art. 68, II e § 6º). Exige pedido, confirmação da Fiscalização e autorização da SAT; o recebedor usa até 30% do saldo devedor por mês (§ 4º); retransferência vedada (art. 69).",
+   "efeito": {
+    "hipoteses": [
+     "exportação (art. 68, I), proporcional às saídas",
+     "alíquota de saída menor que a de entrada (§ 6º)",
+     "redução de base ou isenção com manutenção do crédito (§ 6º)",
+     "débitos insuficientes (§ 6º)"
+    ],
+    "codigos": {
+     "MS000002": "E111 - transferência",
+     "MS020022": "E111 - recebimento"
+    }
+   },
+   "fundamento": "RICMS/MS, arts. 68, 68-A, 68-B e 69 (Lei 1.810/97, art. 76)",
+   "url": "http://aacpdappls.net.ms.gov.br/appls/legislacao/serc/legato.nsf/7a2675fdf26e910204256b1f005348a8/d3cc39d3a6aeeda803256cc20066f1fb?OpenDocument",
+   "vigencia": {
+    "ini": "2022-04",
+    "fim": null
+   },
+   "pagina_atualizada": "redação do Dec. 15.920/2022",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "§ 1º A transferência somente pode ser feita mediante: I - pedido do estabelecimento possuidor do saldo credor acumulado; II - confirmação da existência efetiva do saldo credor acumulado pelo Serviço de Fiscalização; III - autorização expressa do Superintendente de Administração Tributária",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MS)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MS)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MS-TABELA-511",
+   "uf": "MS",
+   "tema": "tabela_ajustes",
+   "titulo": "Códigos de estorno de créditos de MS (Tabela 5.1.1 v.48 e 5.3 v.20)",
+   "resumo": "MS tem E111 específico só para redução de base (MS010003) e perda (MS010004); nos demais casos, o genérico MS019999. Na Tabela 5.3, MS50000000 (estorno de crédito). O MS011000 foi revogado em 01/07/2026.",
+   "efeito": {
+    "codigos": {
+     "MS010003": "Proporcional - saída com redução de base",
+     "MS010004": "Perda, roubo ou deterioração",
+     "MS010005": "Estorno - aquisições internas",
+     "MS010006": "Estorno - aquisições interestaduais",
+     "MS011001": "Estorno do benefício - anulação de prestação de transporte (Anexo I, art. 78)",
+     "MS019999": "Outros estornos de crédito (genérico)",
+     "MS50000000": "C197/D197 - estorno de crédito",
+     "MS021000": "(crédito) Crédito presumido do transporte (Anexo I, art. 78)"
+    }
+   },
+   "fundamento": "Tabelas 5.1.1 (v. 48) e 5.3 (v. 20) de MS, Portal SPED; Res. SEFAZ/MS 3.497/2026",
+   "url": "http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.aspx?CodSistema=SpedFiscal",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "5.1.1 v.49; 5.3 v.20 (baixadas em 14/12/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "MS019999|Outros estornos de crédito para ajuste de apuração ICMS.|01042009|",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MS)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MS)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MG-ESTORNO-ISENTAS",
+   "uf": "MG",
+   "tema": "estorno_isentas",
+   "titulo": "Estorno do crédito quando a saída ou prestação seguinte é isenta ou não tributada",
+   "resumo": "O crédito é estornado quando a saída ou prestação seguinte é isenta ou não tributada (art. 40, I e II), no mesmo período da saída (art. 43). Em MG o estorno NÃO vai no E111: emite-se NF-e de ajuste sem destaque (CFOP 5.949) e lança-se em C197 com MG50000999 (Tabela 5.3). O E111 MG019999 é só para o estorno opcional do crédito acumulado (art. 44).",
+   "efeito": {
+    "codigo_e111": null,
+    "codigo_c197_d197": "MG50000999"
+   },
+   "fundamento": "RICMS/MG 2023 (Dec. 48.589/2023), art. 40, I e II; art. 42, § 2º; art. 43; Tabela 5.3 de MG (v. 35): MG50000999",
+   "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/regulamento2023_1.html",
+   "vigencia": {
+    "ini": "2023-07",
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "§ 2º – Para fins da EFD, o valor referente ao crédito a ser estornado deverá ser escriturado no registro C197 – ajuste de documento, utilizando o código de ajuste: “MG50000999, estorno de crédito, outros ajustes”.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MG)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MG)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MG-ESTORNO-REDUCAO",
+   "uf": "MG",
+   "tema": "estorno_reducao_base",
+   "titulo": "Estorno proporcional na saída com redução de base de cálculo",
+   "resumo": "Com redução de base na operação ou prestação seguinte, o estorno é proporcional à redução (art. 40, IV). Lançamento pela regra geral do art. 42: NF-e de ajuste (CFOP 5.949) e C197 MG50000999.",
+   "efeito": {
+    "codigo_e111": null,
+    "codigo_c197_d197": "MG50000999",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/MG 2023, art. 40, IV; art. 42, § 2º",
+   "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/regulamento2023_1.html",
+   "vigencia": {
+    "ini": "2023-07",
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "IV – vierem a ser objeto de subsequente operação ou prestação com redução de base de cálculo, hipótese em que o estorno será proporcional à redução;",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MG)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MG)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MG-ESTORNO-PERDA",
+   "uf": "MG",
+   "tema": "estorno_perda",
+   "titulo": "Estorno por perecimento, extravio, furto, roubo ou perda",
+   "resumo": "O crédito é estornado na perda, deterioração, extravio, furto ou roubo, no mesmo período do fato (art. 40, V); perdas normais do processo não geram estorno (§ 9º). Lançamento: NF-e de ajuste e C197 MG50000999.",
+   "efeito": {
+    "codigo_e111": null,
+    "codigo_c197_d197": "MG50000999"
+   },
+   "fundamento": "RICMS/MG 2023, art. 40, V, §§ 7º e 9º; art. 42",
+   "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/regulamento2023_1.html",
+   "vigencia": {
+    "ini": "2023-07",
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "V – vierem a ser objeto de perecimento, deterioração, inutilização, extravio, furto, roubo ou perda, por qualquer motivo, da mesma mercadoria ou bem, ou de outra dela resultante, dentro do mesmo período em que se verificar o fato",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MG)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MG)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MG-ESTORNO-TRANSPORTE-OUTRA-UF",
+   "uf": "MG",
+   "tema": "estorno_transporte_outra_uf",
+   "titulo": "Transportadora: crédito de combustível e insumos só na proporção das prestações tributadas por MG",
+   "resumo": "O crédito de combustível, lubrificante, pneus e câmaras de ar da transportadora fica limitado ao percentual das prestações tributadas no faturamento, só para veículos próprios (art. 31, VI). A Consulta 013/2003 da SEF/MG manda estornar o crédito do diesel usado em prestações iniciadas em outra UF, mesmo abastecido em MG. Sem código próprio: C197 MG50000999. Atenção: a consulta é anterior ao RICMS/2023.",
+   "efeito": {
+    "codigo_e111": null,
+    "codigo_c197_d197": "MG50000999",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/MG 2023, art. 31, VI; art. 40, § 6º; art. 42, § 2º; Consulta de Contribuinte 013/2003",
+   "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/consultas_contribuintes/2003/cc013_2003.html",
+   "vigencia": {
+    "ini": "2023-07",
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "A Consulente somente poderá apropriar-se, neste Estado, do crédito relativo ao óleo diesel consumido nas prestações de serviço de transporte ferroviário iniciadas em território mineiro e objeto de tributação por Minas Gerais",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MG)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MG)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MG-TRANSP-OUTORGADO",
+   "uf": "MG",
+   "tema": "credito_outorgado_transporte",
+   "titulo": "Crédito presumido de 20% do transporte rodoviário de cargas (opcional desde 2025)",
+   "resumo": "O transportador rodoviário de cargas pode optar por crédito presumido de 20% do imposto, vedado qualquer outro crédito; a opção abrange todos os estabelecimentos, é feita em janeiro e vale o ano todo. Desde 01/2025 (Decreto 48.957/2024) a regra é débito e crédito e o presumido é opcional. E111 MG020002. Vigência até 31/12/2032. (Para os demais transportes, exceto rodoviário de cargas e passageiros, aéreo e ferroviário, há regra igual no Anexo IV, item 3.)",
+   "efeito": {
+    "percentual": 0.2,
+    "veda_outros_creditos": true,
+    "opcional": true,
+    "codigo_e111": "MG020002"
+   },
+   "fundamento": "RICMS/MG 2023, Anexo IV, Parte 1, item 24 (redação do Dec. 48.957/2024, efeitos desde 01/01/2025) e item 3; Conv. ICMS 190/17; Tabela 5.1.1 de MG: MG020002",
+   "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/anexoiv2023_3.html",
+   "vigencia": {
+    "ini": "2025-01",
+    "fim": "2032-12"
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "24.2 A opção pelo crédito presumido, nos termos do inciso XVIII do art. 185 deste regulamento, abrangerá todos os estabelecimentos do contribuinte no território nacional, vedado o aproveitamento de quaisquer outros créditos.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MG)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MG)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MG-CRED-ACUMULADO",
+   "uf": "MG",
+   "tema": "credito_acumulado",
+   "titulo": "Crédito acumulado (Anexo III): DCA-ICMS, NF-e com visto e registros 1200/1210",
+   "resumo": "O crédito acumulado vem de exportação, diferimento ou carga de 7% na indústria e das hipóteses especiais do Anexo III. Transferir ou usar exige DCA-ICMS na Delegacia Fiscal, NF-e com visto eletrônico e registros 1200/1210; quem recebe usa até 30% do saldo devedor (C197 MG10990002 e MG60990002). Para transportadora, crédito acumulado transferível é raro.",
+   "efeito": {
+    "hipoteses": [
+     "exportação (art. 153, III; Anexo III, art. 1º)",
+     "diferimento ou carga de 7% na indústria (Anexo III, art. 4º)",
+     "hipóteses especiais do Anexo III, Capítulo II"
+    ],
+    "codigos": {
+     "MG019999": "E111 - estorno opcional do art. 44",
+     "MG10990002": "C197 - crédito acumulado recebido",
+     "MG60990002": "C197 - dedução do crédito recebido (até 30% do saldo devedor)"
+    }
+   },
+   "fundamento": "RICMS/MG 2023, art. 30, § 2º; art. 44; Anexo III, arts. 1º a 13",
+   "url": "https://www.fazenda.mg.gov.br/empresas/legislacao_tributaria/ricms_2023_seco/anexoiii2023_1.html",
+   "vigencia": {
+    "ini": "2023-07",
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 8º – O contribuinte que receber crédito acumulado em transferência [...] poderá utilizá-lo apenas para pagamento de até 30% (trinta por cento) do saldo devedor do ICMS apurado a partir do período em que ocorrer o recebimento",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MG)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MG)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "MG-TABELA-511",
+   "uf": "MG",
+   "tema": "tabela_ajustes",
+   "titulo": "Códigos de estorno de créditos de MG (Tabela 5.1.1 v.38 e Tabela 5.3 v.35)",
+   "resumo": "No E111, MG tem só códigos genéricos ou de ato administrativo; o estorno operacional é por C197 (art. 42, § 2º).",
+   "efeito": {
+    "codigos": {
+     "MG50000999": "C197 - estorno de crédito, outros ajustes (art. 42, § 2º)",
+     "MG019999": "E111 - estorno de créditos (genérico; art. 44)",
+     "MG010001": "E111 - estorno determinado por ato administrativo ou judicial",
+     "MG010002": "E111 - estorno por opção pelo Simples Nacional",
+     "MG020002": "E111 - outros créditos: crédito presumido"
+    }
+   },
+   "fundamento": "Tabela 5.1.1 de MG (v. 38) e Tabela 5.3 de MG (v. 35), Portal SPED; RICMS/MG 2023, art. 42, § 2º",
+   "url": "http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.aspx?CodSistema=SpedFiscal",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "5.1.1 v.38; 5.3 v.35 (baixadas em 11/11/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "MG019999|Apuração do ICMS; Estorno de créditos para ajuste de apuração ICMS.|01012009|",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (MG)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote MG)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "ES-ESTORNO-ISENTAS",
+   "uf": "ES",
+   "tema": "estorno_isentas",
+   "titulo": "Estorno do crédito quando a saída ou prestação seguinte é isenta ou não tributada",
+   "resumo": "O crédito é estornado quando a mercadoria ou o serviço tem saída ou prestação isenta ou não tributada imprevisível na entrada (art. 102, I e II). No ES o estorno se faz por nota fiscal com destaque do imposto, registrada nas saídas (art. 104): o valor entra como débito do documento. Não há código específico; os genéricos são ES010100 (E111) e ES50000500 (C197), com descrição complementar obrigatória. Atenção: estorno feito por NF com destaque não aparece como estorno na EFD, e a ferramenta pode apontá-lo como faltante.",
+   "efeito": {
+    "codigo_e111": "ES010100",
+    "codigo_c197_d197": "ES50000500"
+   },
+   "fundamento": "RICMS/ES (Dec. 1.090-R/2002), arts. 102, I e II, 103 e 104; Lei 7.000/2001, art. 50; Tabelas 5.1.1 e 5.3 do ES",
+   "url": "https://www3.sefaz.es.gov.br/legislacao/doc/RICMS%20%20%20DEC%201090%20R/02%20-%20T%C3%ADtulo%20I%2F22%20-%20CAP%20IX%20-%20SE%C3%87%20VI.htm",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 104. O estorno se efetivará mediante emissão de nota fiscal, com destaque do imposto, a qual deverá: I - conter a observação de que foi extraída para fins de estorno de imposto indevidamente creditado; II - conter a indicação do fato determinante",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (ES)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote ES)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "ES-ESTORNO-REDUCAO",
+   "uf": "ES",
+   "tema": "estorno_reducao_base",
+   "titulo": "Estorno proporcional na redução de base de cálculo (conforme cada benefício)",
+   "resumo": "O art. 102 não traz a redução de base de forma genérica: o estorno proporcional está em cada inciso do art. 70 que concede a redução (ex.: cesta básica), e o art. 102, §§ 3º e 4º, cobre o crédito que se torna parcialmente indevido. Meio: NF de estorno com destaque (art. 104); códigos genéricos ES010100 e ES50000500.",
+   "efeito": {
+    "codigo_e111": "ES010100",
+    "codigo_c197_d197": "ES50000500",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/ES, art. 70 (incisos com estorno proporcional); art. 102, §§ 3º e 4º; art. 104",
+   "url": "https://www3.sefaz.es.gov.br/legislacao/doc/RICMS%20%20%20DEC%201090%20R/02%20-%20T%C3%ADtulo%20I%2F16%20-%20CAP%20VII.htm",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-11-16",
+   "status": "aprovada",
+   "trecho_oficial": "de forma que a carga tributária efetiva resulte no percentual de sete por cento, devendo o crédito relativo às aquisições dos produtos ser estornado proporcionalmente à redução da base de cálculo do imposto ( Convênios ICMS 128/94 )",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (ES)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote ES)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "ES-ESTORNO-PERDA",
+   "uf": "ES",
+   "tema": "estorno_perda",
+   "titulo": "Estorno por perecimento, deterioração, extravio, furto, roubo ou perda",
+   "resumo": "O crédito é estornado na perda, perecimento, deterioração, extravio, furto ou roubo, salvo sinistro indenizado (art. 102, § 3º, II), por NF com destaque (art. 104). A partir de 01/01/2027 (Dec. 6.510-R/2026), a perda de estoque exige NF-e de débito (finNFe 6, tpNFDebito 07, CFOP 5.927) — art. 104-A. Códigos genéricos ES010100 e ES50000500.",
+   "efeito": {
+    "codigo_e111": "ES010100",
+    "codigo_c197_d197": "ES50000500"
+   },
+   "fundamento": "RICMS/ES, art. 102, § 3º, II, e § 4º; art. 104; art. 104-A (Dec. 6.510-R/2026, efeitos desde 01/01/2027)",
+   "url": "https://www3.sefaz.es.gov.br/legislacao/doc/RICMS%20%20%20DEC%201090%20R/02%20-%20T%C3%ADtulo%20I%2F22%20-%20CAP%20IX%20-%20SE%C3%87%20VI.htm",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "II - nos casos de perecimento, deterioração, inutilização, extravio, furto, roubo ou perda, por qualquer motivo, da mesma mercadoria ou de outra dela resultante, exceto na hipótese de indenização por sinistro",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (ES)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote ES)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "ES-ESTORNO-TRANSPORTE-OUTRA-UF",
+   "uf": "ES",
+   "tema": "estorno_transporte_outra_uf",
+   "titulo": "Transportadora: crédito de combustível e insumos limitado às prestações tributadas no ES",
+   "resumo": "A transportadora pode creditar combustível, lubrificantes, ARLA 32, pneus, câmaras de ar e fretes de veículos próprios, mesmo com ICMS retido por ST (art. 99), limitado ao percentual das prestações tributadas sobre o total das prestações de todos os estabelecimentos no ES, no mesmo período (art. 99, §§ 1º e 2º). Não há código próprio do transportador; usa-se o genérico ES010100.",
+   "efeito": {
+    "codigo_e111": "ES010100",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/ES, art. 99, caput e §§ 1º e 2º (redação do Dec. 5.883-R/2024); Lei 7.000/2001, art. 49-A, § 1º",
+   "url": "https://www3.sefaz.es.gov.br/legislacao/doc/RICMS%20%20%20DEC%201090%20R/02%20-%20T%C3%ADtulo%20I%2F20%20-%20CAP%20IX%20-%20SE%C3%87%20IV.htm",
+   "vigencia": {
+    "ini": "2024-11",
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "I - apurar-se-á o percentual das prestações tributadas em relação ao total das prestações tributadas e não tributadas, tomando-se, para esta comparação, informações do mesmo período de apuração do referido crédito, relativamente a todos os estabelecimentos da mesma empresa neste Estado",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (ES)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote ES)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "ES-TRANSP-OUTORGADO",
+   "uf": "ES",
+   "tema": "credito_outorgado_transporte",
+   "titulo": "Crédito presumido de 20% do transporte (alternativo aos créditos de insumos)",
+   "resumo": "O prestador de serviço de transporte tem crédito presumido de 20% do imposto devido (Conv. 106/96), vedados quaisquer outros créditos; não vale para transporte aéreo nem para as prestadoras do Conv. ICMS 51/19. É alternativo ao crédito de insumos (Lei 7.000, art. 49-A, § 2º). E111 ES020219 (desde 05/2023).",
+   "efeito": {
+    "percentual": 0.2,
+    "veda_outros_creditos": true,
+    "opcional": true,
+    "codigo_e111": "ES020219"
+   },
+   "fundamento": "RICMS/ES, art. 107, XXXVII (Dec. 4.506-R/2019, efeitos desde 01/10/2019); Lei 7.000/2001, art. 49-A, § 2º; Tabela 5.1.1 do ES: ES020219",
+   "url": "https://www3.sefaz.es.gov.br/legislacao/doc/RICMS%20%20%20DEC%201090%20R/02%20-%20T%C3%ADtulo%20I%2F24%20-%20CAP%20IX%20-%20SE%C3%87%20VIII.htm",
+   "vigencia": {
+    "ini": "2019-10",
+    "fim": null
+   },
+   "pagina_atualizada": null,
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "XXXVII - de vinte por cento do valor do imposto devido na prestação, ao prestador de serviço de transporte, nos termos do Convênio ICMS nº 106/96, observado o seguinte: (art. 49-A, § 2º, da Lei nº 7.000, de 2001) a) aos estabelecimentos beneficiários, fica vedada a utilização de quaisquer outros créditos",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (ES)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote ES)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
   },
   {
    "id": "ES-CRED-ACUMULADO",
@@ -807,7 +2017,7 @@
     "fim": null
    },
    "pagina_atualizada": null,
-   "verificado": "2026-12-07",
+   "verificado": "2026-12-20",
    "status": "aprovada",
    "trecho_oficial": "Art. 112. O estabelecimento exportador que possuir [...] saldo credor acumulado do imposto [...] poderá utilizá-lo para: I - transferi-lo a qualquer outro estabelecimento seu; [...] III - transferi-lo [...] para fornecedor situado fora deste Estado [...]; V - liquidar, mediante compensação, o imposto devido na importação de máquinas, aparelhos e equipamentos industriais",
    "historico": [
@@ -828,6 +2038,521 @@
     }
    ],
    "aprovado_em": "2026-12-07"
+  },
+  {
+   "id": "ES-TABELA-511",
+   "uf": "ES",
+   "tema": "tabela_ajustes",
+   "titulo": "Códigos de estorno de créditos do ES (Tabela 5.1.1 v.37 e Tabela 5.3 v.14)",
+   "resumo": "O ES tem só os genéricos de estorno (ES010100 no E111 e ES50000500 no C197/D197), com descrição complementar obrigatória, além de códigos de hipóteses específicas.",
+   "efeito": {
+    "codigos": {
+     "ES010100": "E111 - estorno de créditos não especificado (descrição obrigatória)",
+     "ES50000500": "C197/D197 - estorno de crédito não especificado (descrição obrigatória)",
+     "ES50000501": "C197 - estorno: valor destacado a maior no documento",
+     "ES010104": "E111 - estorno pelo prestador em CT-e substituto (art. 543-V-A)",
+     "ES50001000": "C197/D197 - estorno do crédito em CT-e substituto",
+     "ES020219": "E111 - crédito presumido de 20% do transporte (art. 107, XXXVII)"
+    }
+   },
+   "fundamento": "Tabela 5.1.1 do ES (v. 37) e Tabela 5.3 do ES (v. 14), Portal SPED",
+   "url": "http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.aspx?CodSistema=SpedFiscal",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "5.1.1 v.37; 5.3 v.14 (baixadas em 11/11/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "ES010100|ESTORNO DE CRÉDITOS: 'NÃO ESPECIFICADO' em outro código (Obrigatório informar descrição complementar)|01102011|",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (ES)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote ES)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "GO-ESTORNO-ISENTAS",
+   "uf": "GO",
+   "tema": "estorno_isentas",
+   "titulo": "Estorno do crédito por saída ou prestação isenta ou não tributada (proporcional quando há saídas mistas)",
+   "resumo": "O crédito é estornado quando a saída ou prestação for isenta ou não tributada (art. 58, I); com saídas isentas e tributadas juntas, o estorno é proporcional a elas (art. 60), regra que vale também para energia, transporte e comunicação (art. 61). GO usa códigos E111 específicos por tipo de entrada: GO010046 (proporcional, mercadoria), GO010022 (mercadoria), GO010050 (serviço de transporte tomado, proporcional). Não há genérico vigente (GO019999 acabou em 07/2010).",
+   "efeito": {
+    "codigo_e111": "GO010046",
+    "codigo_e111_integral": "GO010022",
+    "codigo_e111_servico_transporte_proporcional": "GO010050",
+    "proporcional": true
+   },
+   "fundamento": "RCTE/GO (Dec. 4.852/97), art. 58, I, 'a' e 'c'; arts. 60 e 61; Tabela 5.1.1 de GO (v. 151)",
+   "url": "https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/RCTE.htm",
+   "vigencia": {
+    "ini": "1998-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RCTE consolidado até o Decreto 11.012, de 02/12/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 60. Quando houver saídas ou prestações isentas, não tributadas ou sujeitas à incidência única do imposto juntamente com saídas ou prestações tributadas pela incidência normal do ICMS, o estorno deve ser feito na proporção em que estas saídas isentas, não tributadas ou sujeitas à incidência única representarem do total",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (GO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote GO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "GO-ESTORNO-REDUCAO",
+   "uf": "GO",
+   "tema": "estorno_reducao_base",
+   "titulo": "Estorno proporcional por redução de base de cálculo",
+   "resumo": "O estorno é proporcional à redução (art. 58, I, 'b'); não há estorno se a entrada também teve redução com carga menor ou igual à da saída (§ 4º). E111: GO010023 (mercadoria), GO010024 (serviço de transporte), GO010025 (energia), GO010018 (comunicação).",
+   "efeito": {
+    "codigo_e111": "GO010023",
+    "codigo_e111_servico_transporte": "GO010024",
+    "proporcional": true
+   },
+   "fundamento": "RCTE/GO, art. 58, I, 'b', e §§ 4º e 5º; art. 61; Tabela 5.1.1 de GO",
+   "url": "https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/RCTE.htm",
+   "vigencia": {
+    "ini": "1998-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RCTE até o Decreto 11.012/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "b) objeto de saída ou prestação de serviço correspondente contemplada com redução de base de cálculo, hipótese em que o estorno é proporcional a essa redução;",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (GO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote GO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "GO-ESTORNO-PERDA",
+   "uf": "GO",
+   "tema": "estorno_perda",
+   "titulo": "Estorno por sinistro, furto, roubo ou perecimento",
+   "resumo": "O crédito é estornado quando não houver operação ou prestação posterior por sinistro, furto, roubo, perecimento ou outro motivo comprovado, no período em que isso ficar evidenciado (art. 58, III e § 1º). E111: GO010041 (mercadoria), GO010044 (serviço de transporte).",
+   "efeito": {
+    "codigo_e111": "GO010041",
+    "codigo_e111_servico_transporte": "GO010044"
+   },
+   "fundamento": "RCTE/GO, art. 58, III, e § 1º; art. 61; Tabela 5.1.1 de GO",
+   "url": "https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/RCTE.htm",
+   "vigencia": {
+    "ini": "1998-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RCTE até o Decreto 11.012/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "III - inexistir, por qualquer motivo, operação ou prestação posterior, em razão de sinistro, furto, roubo, perecimento ou qualquer outro motivo, desde que devidamente comprovados;",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (GO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote GO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "GO-ESTORNO-TRANSPORTE-OUTRA-UF",
+   "uf": "GO",
+   "tema": "estorno_transporte_outra_uf",
+   "titulo": "Crédito de combustível do transportador só para prestações iniciadas em GO (IN 1.125/12)",
+   "resumo": "O crédito do combustível do transportador vale só para o consumido em prestação iniciada em Goiás. GO tem método próprio (IN 1.125/12): quantidade × PMPF × carga interna (ou alíquota específica no monofásico), com teto por distância e consumo km/l por PBT, e exige MDF-e com a chave do CT-e. O combustível de prestação não iniciada em GO e o excedente são estornados no E111 GO010056; o crédito entra pelo GO020080. Atenção: a ferramenta estima pela proporção das prestações; GO exige o cálculo da IN.",
+   "efeito": {
+    "codigo_e111": "GO010056",
+    "codigo_e111_transportador_art25": "GO010056",
+    "codigo_e111_credito_combustivel": "GO020080"
+   },
+   "fundamento": "RCTE/GO, art. 46, § 6º; IN 1.125/12-GSF, arts. 2º a 6º-A (alterada pelas INs 1.431/19, 1.528/22 e 1.555/23); Tabela 5.1.1 de GO",
+   "url": "https://appasp.economia.go.gov.br/legislacao/arquivos/Secretario/IN/IN_1125_2012.htm",
+   "vigencia": {
+    "ini": "2012-11",
+    "fim": null
+   },
+   "pagina_atualizada": "IN 1.125/12 com alterações até a IN 1.555/23",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 3º O imposto creditado correspondente à aquisição de combustível utilizado em prestação não iniciada no território goiano, apurado na forma prevista nesta instrução, deve ser estornado.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (GO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote GO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "GO-TRANSP-OUTORGADO",
+   "uf": "GO",
+   "tema": "credito_outorgado_transporte",
+   "titulo": "Crédito presumido de 20% do transporte (opcional, substitui os demais créditos)",
+   "resumo": "Crédito presumido de 20% do ICMS devido na prestação intermunicipal e interestadual (exceto aérea), opcional e em substituição ao sistema normal de créditos (arts. 63 e 64, I); a opção vale para todos os estabelecimentos e para o exercício completo. E111 GO020097. Sem data final. (Há também o LOGPRODUZIR, crédito outorgado de 50% a 80% para operador de logística com TARE — Dec. 5.835/03, E111 GO020003.)",
+   "efeito": {
+    "percentual": 0.2,
+    "veda_outros_creditos": true,
+    "opcional": true,
+    "codigo_e111": "GO020097"
+   },
+   "fundamento": "RCTE/GO, art. 63, caput e § 1º; art. 64, I, e §§ 1º e 2º; Tabela 5.1.1 de GO",
+   "url": "https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/RCTE.htm",
+   "vigencia": {
+    "ini": "1998-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RCTE até o Decreto 11.012/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "I - prestador de serviço de transporte interestadual e intermunicipal, excetuado o de transporte aéreo, no percentual de 20% (vinte por cento), aplicado sobre o valor do ICMS devido na prestação, que deve ser adotado, opcionalmente, pelo contribuinte, em substituição ao sistema normal de creditamento",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (GO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote GO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "GO-CRED-ACUMULADO",
+   "uf": "GO",
+   "tema": "credito_acumulado",
+   "titulo": "Crédito acumulado: transferência (arts. 55, 56, 56-A e 56-B)",
+   "resumo": "O saldo de exportação vai para outro estabelecimento próprio em GO e, depois, para fornecedor goiano (até 30% da operação), para compensar ST ou para contribuinte que comprove compra de cotas de fundos (uso até 50% do imposto). O art. 56-A permite compensar entre estabelecimentos do mesmo contribuinte em GO. O saldo gerado por alíquota de entrada maior que a de saída não é transferível (§ 4º). Controle no registro 1200 e C197/D197: GO40990010 (transferência) e GO10990013 (recebimento).",
+   "efeito": {
+    "hipoteses": [
+     "exportação (art. 55)",
+     "saldo credor permanente de ST (art. 56, I, 'a')",
+     "projeto agroindustrial, inclusive transporte (art. 56, II)",
+     "compensação entre estabelecimentos próprios (art. 56-A)"
+    ],
+    "codigos": {
+     "GO40990010": "C197 - transferência de crédito de exportação",
+     "GO10990013": "C197 - recebimento de crédito de exportação"
+    }
+   },
+   "fundamento": "RCTE/GO, arts. 55, 56, 56-A e 56-B; Tabela 5.3 de GO (v. 47)",
+   "url": "https://appasp.economia.go.gov.br/legislacao/arquivos/Rcte/RCTE.htm",
+   "vigencia": {
+    "ini": "1998-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RCTE até o Decreto 11.012/2026",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "§ 4º Em qualquer hipótese, o disposto neste artigo não se aplica ao saldo credor acumulado em decorrência da alíquota de entrada ser superior à de saída da mercadoria ou da prestação de serviço",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (GO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote GO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "GO-TABELA-511",
+   "uf": "GO",
+   "tema": "tabela_ajustes",
+   "titulo": "Códigos de estorno de créditos de GO (Tabela 5.1.1 v.151)",
+   "resumo": "Em GO o estorno vai no E111 com código específico por hipótese e tipo de entrada; não há genérico vigente para ICMS próprio.",
+   "efeito": {
+    "codigos": {
+     "GO010022": "Mercadoria - saída isenta ou não tributada (art. 58, I, 'a')",
+     "GO010023": "Mercadoria - saída com redução de base",
+     "GO010041": "Sinistro, furto, roubo ou perecimento (art. 58, III)",
+     "GO010046": "Proporcional às isentas e não tributadas, mercadoria (art. 60)",
+     "GO010050": "Proporcional, serviço de transporte tomado",
+     "GO010056": "Combustível do transportador além do consumido em prestação iniciada em GO (art. 46, § 6º; IN 1.125/12)",
+     "GO020080": "(crédito) Combustível do prestador de transporte",
+     "GO020097": "(crédito) Crédito presumido de 20% do transporte (art. 64, I)"
+    }
+   },
+   "fundamento": "Tabelas 5.1.1 (v. 151) e 5.3 (v. 47) de GO, Portal SPED",
+   "url": "http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.aspx?CodSistema=SpedFiscal",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "5.1.1 v.153; 5.3 v.47 (baixadas em 14/12/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "GO010056|Estorno de crédito para ajustar o aproveitamento do crédito do ICMS das aquisições de combustíveis face ao combustível consumido na prestação de serviço tributado iniciada neste Estado. - RCTE - art. 46, § 6º, inciso IV e IN 1.125/12-GSF art. 6º.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (GO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote GO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "TO-ESTORNO-ISENTAS",
+   "uf": "TO",
+   "tema": "estorno_isentas",
+   "titulo": "Estorno do crédito por saída ou prestação isenta ou não tributada",
+   "resumo": "O crédito deve ser estornado quando a mercadoria ou serviço tiver saída ou prestação isenta ou não tributada (art. 30, I e II); exportação não estorna (art. 34). E111 TO012200 (entradas com saída posterior isenta) ou o genérico TO012000. Atenção: conferido no RICMS/TO atualizado até 03/2023 (site oficial da Sefaz-TO fora do ar).",
+   "efeito": {
+    "codigo_e111": "TO012200",
+    "codigo_e111_generico": "TO012000"
+   },
+   "fundamento": "RICMS/TO (Dec. 2.912/06), arts. 30, I e II, 32 e 34; Tabela 5.1.1 de TO (v. 13)",
+   "url": "https://web.archive.org/web/20230329220036/http://dtri.sefaz.to.gov.br/legislacao/ntributaria/decretos/Decreto2.912.06%20com%20redacao.doc",
+   "vigencia": {
+    "ini": "2007-01",
+    "fim": null
+   },
+   "pagina_atualizada": "RICMS/TO atualizado até o Dec. 6.598, de 10/03/2023 (cópia oficial arquivada)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 30. O contribuinte deve efetuar, obrigatoriamente, o estorno do imposto creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento: I – for objeto de saída ou prestação de serviço não-tributada ou isenta, sendo esta circunstância imprevisível na data da entrada",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (TO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote TO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "TO-ESTORNO-REDUCAO",
+   "uf": "TO",
+   "tema": "estorno_reducao_base",
+   "titulo": "Estorno proporcional por redução de base na operação seguinte",
+   "resumo": "Com redução de base na operação ou prestação seguinte, o estorno é proporcional à redução (art. 30, V). E111 TO012100. Conferido no RICMS/TO até 03/2023.",
+   "efeito": {
+    "codigo_e111": "TO012100",
+    "proporcional": true
+   },
+   "fundamento": "RICMS/TO, art. 30, V, e § 3º; Tabela 5.1.1 de TO",
+   "url": "https://web.archive.org/web/20230329220036/http://dtri.sefaz.to.gov.br/legislacao/ntributaria/decretos/Decreto2.912.06%20com%20redacao.doc",
+   "vigencia": {
+    "ini": "2007-01",
+    "fim": null
+   },
+   "pagina_atualizada": "até o Dec. 6.598/2023",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "V – beneficiar-se de redução da base de cálculo na operação ou prestação subseqüente, hipótese em que o estorno é proporcional à redução.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (TO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote TO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "TO-ESTORNO-PERDA",
+   "uf": "TO",
+   "tema": "estorno_perda",
+   "titulo": "Estorno por perecimento, deterioração, extravio, furto, roubo, incêndio ou naufrágio",
+   "resumo": "O crédito é estornado quando não houver operação posterior por perda (art. 30, IV). Sem código específico: E111 genérico TO012000. Conferido no RICMS/TO até 03/2023.",
+   "efeito": {
+    "codigo_e111": "TO012000"
+   },
+   "fundamento": "RICMS/TO, art. 30, IV, e § 1º; Tabela 5.1.1 de TO",
+   "url": "https://web.archive.org/web/20230329220036/http://dtri.sefaz.to.gov.br/legislacao/ntributaria/decretos/Decreto2.912.06%20com%20redacao.doc",
+   "vigencia": {
+    "ini": "2007-01",
+    "fim": null
+   },
+   "pagina_atualizada": "até o Dec. 6.598/2023",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "IV – inexistir, por qualquer motivo, operação ou prestação posterior, inclusive em razão de perecimento, deterioração, extravio, furto, roubo, incêndio ou naufrágio da mercadoria;",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (TO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote TO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "TO-TRANSP-OUTORGADO",
+   "uf": "TO",
+   "tema": "credito_outorgado_transporte",
+   "titulo": "Crédito presumido de 20% do transporte (opcional, veda os demais créditos)",
+   "resumo": "Crédito presumido de 20% do ICMS devido na prestação de transporte, em substituição ao sistema normal, vedado o aproveitamento de quaisquer outros créditos, com opção no RUDFTO; excetuado o transporte aéreo (art. 9º, III). E111 TO023250. Sem data final no texto de 2023.",
+   "efeito": {
+    "percentual": 0.2,
+    "veda_outros_creditos": true,
+    "opcional": true,
+    "codigo_e111": "TO023250"
+   },
+   "fundamento": "RICMS/TO, art. 9º, III; Tabela 5.1.1 de TO",
+   "url": "https://web.archive.org/web/20230329220036/http://dtri.sefaz.to.gov.br/legislacao/ntributaria/decretos/Decreto2.912.06%20com%20redacao.doc",
+   "vigencia": {
+    "ini": "2007-01",
+    "fim": null
+   },
+   "pagina_atualizada": "até o Dec. 6.598/2023",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "III – 20% do valor do ICMS devido na prestação de serviço de transporte, em substituição ao sistema normal de tributação, vedado o aproveitamento de quaisquer créditos e mediante consignação da opção Livro de Registro de Utilização de Documentos Fiscais e Termo de Ocorrência",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (TO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote TO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "TO-CRED-ACUMULADO",
+   "uf": "TO",
+   "tema": "credito_acumulado",
+   "titulo": "Transferência de saldo credor acumulado (arts. 20 a 27-F)",
+   "resumo": "O saldo credor acumulado vai para outro estabelecimento do próprio contribuinte em TO, por petição autorizada pela Delegacia Regional, limitado ao saldo devedor do destinatário. Transferir a terceiros é vedado, salvo exportação por produtor rural ou cooperativa (arts. 27-A a 27-F). E111: TO001030 (cedente) e TO023320 (recebedor).",
+   "efeito": {
+    "hipoteses": [
+     "entre estabelecimentos do mesmo contribuinte em TO (arts. 20 a 26)",
+     "exportação por produtor rural ou cooperativa para terceiros (arts. 27-A a 27-F)"
+    ],
+    "codigos": {
+     "TO001030": "E111 - débito da transferência",
+     "TO023320": "E111 - crédito recebido"
+    }
+   },
+   "fundamento": "Lei 1.287/01, art. 29; RICMS/TO, arts. 20 a 27-F; Tabela 5.1.1 de TO",
+   "url": "https://web.archive.org/web/20230329220036/http://dtri.sefaz.to.gov.br/legislacao/ntributaria/decretos/Decreto2.912.06%20com%20redacao.doc",
+   "vigencia": {
+    "ini": "2007-01",
+    "fim": null
+   },
+   "pagina_atualizada": "até o Dec. 6.598/2023",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "Art. 20. Para efeito de aplicação do disposto no art. 29 da Lei 1.287/01, os saldos credores acumulados podem ser transferidos a outro estabelecimento do contribuinte, localizado neste Estado, nas hipóteses e termos estabelecidos nesta Seção.",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (TO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote TO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
+  },
+  {
+   "id": "TO-TABELA-511",
+   "uf": "TO",
+   "tema": "tabela_ajustes",
+   "titulo": "Códigos de estorno de créditos de TO (Tabela 5.1.1 v.13; TO não tem Tabela 5.3)",
+   "resumo": "TO tem poucos códigos de estorno e um genérico (TO012000); como não há Tabela 5.3, os ajustes vão pelo E111.",
+   "efeito": {
+    "codigos": {
+     "TO012000": "Estorno de crédito ICMS (genérico)",
+     "TO012100": "Entradas com redução de base na saída",
+     "TO012200": "Entradas com saída posterior isenta",
+     "TO023250": "(crédito) Crédito presumido de 20% do transporte (art. 9º, III)"
+    }
+   },
+   "fundamento": "Tabela 5.1.1 de TO (v. 13), Portal SPED",
+   "url": "http://www.sped.fazenda.gov.br/spedtabelas/AppConsulta/publico/aspx/ConsultaTabelasExternas.aspx?CodSistema=SpedFiscal",
+   "vigencia": {
+    "ini": null,
+    "fim": null
+   },
+   "pagina_atualizada": "5.1.1 v.13 (baixada em 07/12/2026)",
+   "verificado": "2026-12-20",
+   "status": "aprovada",
+   "trecho_oficial": "TO012000|ICMS, ESTORNO DE CRÉDITO, ESTORNO CRÉDITO ICMS|01012009|",
+   "historico": [
+    {
+     "data": "2026-11-11",
+     "mudanca": "Carga inicial (TO)",
+     "por": "Claude (conferido no site oficial da Sefaz / Portal SPED)"
+    },
+    {
+     "data": "2026-12-22",
+     "mudanca": "Aprovada (lote TO)",
+     "por": "Usuário"
+    }
+   ],
+   "aprovado_em": "2026-12-22"
   }
  ]
 }
